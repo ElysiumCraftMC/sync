@@ -473,6 +473,8 @@
    "origin.elysium.faction/none.name": "Scelta casuale",
    "origin.elysium.faction/valaryn.description": "Sei rinato sotto il dominio di Valaryn, una delle tre divinità che benedicono le terre di Elysium",
    "origin.elysium.faction/valaryn.name": "Figlio di Valaryn",
+   "origin.elysium.faction/selune.description": "Sei rinato sotto il dominio di Selune, sii fiero del suo nome poichè un tempo era proibito",
+   "origin.elysium.faction/selune.name": "Figlio di Selune",
 
    "origin.elysium.race/human.name": "Normale",
    "origin.elysium.race/human.description": "La stazza più comune",
