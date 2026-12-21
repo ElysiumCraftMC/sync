@@ -13,12 +13,12 @@
     "elysium:war"
   ],
   "allowedHungerInDims": [
-    "elysium:mine",
+    "elysium:abyss",
     "minecraft:overworld",
-    "elysium:heat"
+    "elysium:challenge"
   ],
   "onPlayerDeathInDimension": {
-    "elysium:village": {
+    "elysium:kobold_village": {
       "returnToSpawn": false,
       "inDim": "minecraft:overworld",
       "atPos": [
