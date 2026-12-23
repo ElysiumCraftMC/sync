@@ -12,7 +12,7 @@
 
     "heightLimit": 256,
     "distanceLimit": 64,
-    
+
     "durability": {
         "INFERIOR": 64,
         "LESSER": 64,
@@ -28,79 +28,123 @@
         "GREATER": 8.0,
         "SUPERIOR": 8.0
     },
-
+    
     "mounts": [
         {
             "id": "minecraft:donkey",
-            "ocarina": "INFERIOR"
+            "ocarina": "INFERIOR",
+            "health": 20.0,
+            "speed": 0.18000000715255737
         },
         {
             "id": "minecraft:mule",
-            "ocarina": "LESSER"
+            "ocarina": "LESSER",
+            "health": 30.0,
+            "speed": 0.2200000137090683
         },
         {
             "id": "minecraft:llama",
-            "ocarina": "LESSER"
+            "ocarina": "LESSER",
+            "health": 30.0,
+            "speed": 0.2200000137090683
         },
         {
             "id": "minecraft:horse",
-            "ocarina": "MEDIUM"
+            "ocarina": "MEDIUM",
+            "health": 40.0,
+            "speed": 0.25999999046325684
         },
         {
             "id": "mythicmounts:acencia",
-            "ocarina": "GREATER"
+            "ocarina": "GREATER",
+            "health": 50.0,
+            "speed": 0.3100000023841858
         },
         {
             "id": "mythicmounts:archelon",
-            "ocarina": "GREATER"
+            "ocarina": "GREATER",
+            "health": 50.0,
+            "speed": 0.3100000023841858
         },
         {
             "id": "mythicmounts:courierbird",
-            "ocarina": "GREATER"
+            "ocarina": "GREATER",
+            "health": 50.0,
+            "speed": 0.3100000023841858
         },
         {
             "id": "mythicmounts:direwolf",
-            "ocarina": "GREATER"
+            "ocarina": "GREATER",
+            "health": 50.0,
+            "speed": 0.3100000023841858
         },
         {
             "id": "mythicmounts:geckotoalizard",
-            "ocarina": "GREATER"
+            "ocarina": "GREATER",
+            "health": 50.0,
+            "speed": 0.3100000023841858
         },
         {
             "id": "mythicmounts:nightmare",
-            "ocarina": "GREATER"
+            "ocarina": "GREATER",
+            "health": 50.0,
+            "speed": 0.3100000023841858
         },
         {
             "id": "mythicmounts:nudibranch",
-            "ocarina": "GREATER"
+            "ocarina": "GREATER",
+            "health": 50.0,
+            "speed": 0.3100000023841858
         },
         {
             "id": "mythicmounts:ridinglizard",
-            "ocarina": "GREATER"
+            "ocarina": "GREATER",
+            "health": 50.0,
+            "speed": 0.3100000023841858
         },
         {
             "id": "mythicmounts:colelytra",
-            "ocarina": "SUPERIOR"
+            "ocarina": "SUPERIOR",
+            "health": 50.0,
+            "speed": 0.3100000023841858
         },
         {
             "id": "mythicmounts:dragon",
-            "ocarina": "SUPERIOR"
+            "ocarina": "SUPERIOR",
+            "health": 50.0,
+            "speed": 0.3100000023841858
         },
         {
             "id": "mythicmounts:firebird",
-            "ocarina": "SUPERIOR"
+            "ocarina": "SUPERIOR",
+            "health": 50.0,
+            "speed": 0.3100000023841858
         },
         {
             "id": "mythicmounts:griffon",
-            "ocarina": "SUPERIOR"
+            "ocarina": "SUPERIOR",
+            "health": 50.0,
+            "speed": 0.3100000023841858
         },
         {
             "id": "mythicmounts:moth",
-            "ocarina": "SUPERIOR"
+            "ocarina": "SUPERIOR",
+            "health": 50.0,
+            "speed": 0.3100000023841858
         },
         {
             "id": "mythicmounts:netherbat",
-            "ocarina": "SUPERIOR"
+            "ocarina": "SUPERIOR",
+            "health": 50.0,
+            "speed": 0.3100000023841858
         }
-    ]
+    ],
+    "integrations": {
+        "combatlog": {
+            "combatBlockSummon": true
+        },
+        "ledger": {
+            "logsEnabled": true
+        }
+    }
 }

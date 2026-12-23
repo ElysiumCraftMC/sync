@@ -14,5 +14,6 @@
   "deathScreen.title": "Sei a terra!",
   "deathScreen.respawn": "Resuscita ad Eloria",
   "deathScreen.titleScreen": "Abbandona Elysium",
-  "deathScreen.quit.confirm": "Perderai oggetti, esperienza e monete. Sei sicuro?"
+  "deathScreen.quit.confirm": "Perderai oggetti, esperienza e monete. Sei sicuro?",
+  "item.minecraft.iron_bars": "Metal Bars"
 }

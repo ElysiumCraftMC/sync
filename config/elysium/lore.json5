@@ -54,6 +54,9 @@
 		"bakery:cake_stand": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"bakery:deepslate_stove": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"bakery:drawer": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -67,6 +70,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"bakery:kitchen_sink": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"bakery:rolling_pin": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"bakery:small_cooking_pot": [
@@ -171,6 +177,9 @@
 		"brewinandchewin:egg_grog": [
 			"\u00a73This alcohol is exclusive for drinking contests",
 		],
+		"brewinandchewin:item_coaster": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"brewinandchewin:keg": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -268,6 +277,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"byg:sythian_crafting_table": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"byg:sythian_scaffolding": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"byg:therium_lamp": [
@@ -552,7 +564,19 @@
 		"candlelight:warped_table": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"chimes:amethyst_chimes": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"chimes:bamboo_chimes": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"chimes:copper_chimes": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"chimes:glass_bells": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"chimes:iron_chimes": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"chipped:alchemy_bench": [
@@ -598,6 +622,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"clutter:acacia_window_sill": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"clutter:andesite_chimney": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"clutter:apple_food_box": [
@@ -678,6 +705,9 @@
 		"clutter:black_silver_wall_candle": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"clutter:blackstone_chimney": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"clutter:blue_armchair": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -733,6 +763,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"clutter:bread_food_box": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"clutter:brick_chimney": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"clutter:brown_armchair": [
@@ -793,6 +826,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"clutter:chorus_fruit_food_box": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"clutter:cobblestone_chimney": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"clutter:copper_bars": [
@@ -930,6 +966,18 @@
 		"clutter:dark_oak_window_sill": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"clutter:deepslate_brick_chimney": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"clutter:deepslate_tile_chimney": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"clutter:diorite_chimney": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"clutter:end_stone_brick_chimney": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"clutter:floor_seating": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -967,6 +1015,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"clutter:golden_wall_candle": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"clutter:granite_chimney": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"clutter:gray_armchair": [
@@ -1368,6 +1419,15 @@
 		"clutter:melon_food_box": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"clutter:mossy_stone_brick_chimney": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"clutter:mud_brick_chimney": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"clutter:nether_brick_chimney": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"clutter:oak_bench": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -1491,6 +1551,9 @@
 		"clutter:pink_silver_wall_candle": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"clutter:polished_blackstone_brick_chimney": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"clutter:potato_food_box": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -1590,6 +1653,9 @@
 		"clutter:red_lamp": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"clutter:red_nether_brick_chimney": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"clutter:red_silver_candelabra": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -1669,6 +1735,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"clutter:squid_plushie": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"clutter:stone_brick_chimney": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"clutter:stripped_acacia_bench": [
@@ -2794,6 +2863,36 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"display_case:display_case": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"dramaticdoors:short_acacia_door": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"dramaticdoors:short_birch_door": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"dramaticdoors:short_crimson_door": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"dramaticdoors:short_dark_oak_door": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"dramaticdoors:short_iron_door": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"dramaticdoors:short_jungle_door": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"dramaticdoors:short_mangrove_door": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"dramaticdoors:short_oak_door": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"dramaticdoors:short_spruce_door": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"dramaticdoors:short_warped_door": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"dramaticdoors:tall_acacia_door": [
@@ -4058,6 +4157,9 @@
 		"dramaticdoors:tall_warped_door": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"dummmmmmy:target_dummy": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"elysium:abyss_hourglass": [
 			"\u00a73Allows to know the time ramaining in the Abyss",
 		],
@@ -4506,28 +4608,55 @@
 		"elysium:worn_copper": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"elysium:worn_copper_nugget": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"elysium:worn_diamond": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"elysium:worn_diamond_nugget": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"elysium:worn_emerald": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"elysium:worn_emerald_nugget": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"elysium:worn_gold": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"elysium:worn_gold_nugget": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"elysium:worn_iron": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"elysium:worn_iron_nugget": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"elysium:worn_netherite": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"elysium:worn_netherite_nugget": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"elysium:worn_silver": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"elysium:worn_silver_nugget": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"elysium:worn_steel": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"elysium:worn_steel_nugget": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"elysium:worn_tin": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"elysium:worn_tin_nugget": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"excessive_building:acacia_mosaic": [
@@ -4558,6 +4687,15 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"excessive_building:andesite_vertical_stairs": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:bamboo_crafting_table": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:bamboo_mosaic_vertical_stairs": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:bamboo_vertical_stairs": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"excessive_building:birch_mosaic": [
@@ -4692,10 +4830,34 @@
 		"excessive_building:calcite_tiles": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"excessive_building:cherry_crafting_table": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:cherry_mosaic": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:cherry_mosaic_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:cherry_mosaic_stairs": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:cherry_mosaic_vertical_stairs": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:cherry_vertical_stairs": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"excessive_building:chiseled_acacia": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"excessive_building:chiseled_bamboo": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"excessive_building:chiseled_birch": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:chiseled_cherry": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"excessive_building:chiseled_crimson": [
@@ -4728,7 +4890,13 @@
 		"excessive_building:chiseled_spruce": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"excessive_building:chiseled_ssoul_sandstone_bricks": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"excessive_building:chiseled_warped": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:cobbled_andesite": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"excessive_building:cobbled_andesite_brick_slab": [
@@ -4770,6 +4938,9 @@
 		"excessive_building:cobbled_deepslate_vertical_stairs": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"excessive_building:cobbled_diorite": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"excessive_building:cobbled_diorite_brick_slab": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -4789,6 +4960,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"excessive_building:cobbled_diorite_wall": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:cobbled_granite": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"excessive_building:cobbled_granite_brick_slab": [
@@ -4830,6 +5004,33 @@
 		"excessive_building:cobblestone_vertical_stairs": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"excessive_building:colored_cherry_crafting_table": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:cracked_blackstone_bricks": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:cracked_calcite_bricks": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:cracked_cobbled_andesite_bricks": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:cracked_cobbled_deepslate_bricks": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:cracked_cobbled_diorite_bricks": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:cracked_cobbled_granite_bricks": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:cracked_cobblestone_bricks": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:cracked_obsidian_bricks": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"excessive_building:cracked_polished_brimstone_brick_slab": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -4840,6 +5041,12 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"excessive_building:cracked_polished_brimstone_brick_wall": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:cracked_polished_brimstone_bricks": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:cracked_smooth_bricks": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"excessive_building:crimson_mosaic": [
@@ -4966,6 +5173,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"excessive_building:end_stone_brick_vertical_stairs": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:fiery_crystal": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"excessive_building:fiery_crystal_block": [
@@ -5445,6 +5655,15 @@
 		"excessive_building:quartz_vertical_stairs": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"excessive_building:rainbow_carpet": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:rainbow_stained_glass": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:rainbow_stained_glass_pane": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"excessive_building:rainbow_terracotta_tile_slab": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -5452,6 +5671,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"excessive_building:rainbow_terracotta_tiles": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:rainbow_wool": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"excessive_building:red_nether_brick_vertical_stairs": [
@@ -5529,6 +5751,9 @@
 		"excessive_building:smooth_brick_wall": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"excessive_building:smooth_bricks": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"excessive_building:smooth_quartz_vertical_stairs": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -5536,6 +5761,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"excessive_building:smooth_sandstone_vertical_stairs": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"excessive_building:smooth_soul_sandstone": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"excessive_building:smooth_soul_sandstone_slab": [
@@ -5774,8 +6002,6 @@
 		],
 		"farmersdelight:canvas_sign": [
 			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"farmersdelight:cod_roll": [
 		],
 		"farmersdelight:cooking_pot": [
 			"\u00a7eCrafted by: \u00a77Artificer",
@@ -6886,6 +7112,12 @@
 		"luphieclutteredmod:blue_mushroom_tarrey_town_planter": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"luphieclutteredmod:blue_puzzle_piece_table": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"luphieclutteredmod:blue_sand_seal_plush": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"luphieclutteredmod:blue_tarrey_town_planter": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -6901,7 +7133,7 @@
 		"luphieclutteredmod:checkeredwallpaperpink": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
-		"luphieclutteredmod:cluttered_purple_cabinet": [
+		"luphieclutteredmod:cluttered_tarrey_town_wood_stove": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:flower_shelf_plant": [
@@ -6916,6 +7148,12 @@
 		"luphieclutteredmod:green_flower_shelf_candle": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"luphieclutteredmod:green_puzzle_piece_table": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"luphieclutteredmod:green_sand_seal_plush": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"luphieclutteredmod:green_tarrey_town_planter": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -6923,9 +7161,6 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:lily_hills_flooring": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_amethyst_endtable": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_ancient_codex": [
@@ -6947,6 +7182,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_antique_sewing_machine": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"luphieclutteredmod:luphie_apple_chair": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_art_academy_box_of_paint": [
@@ -6980,9 +7218,6 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_black_cat_plant_pot": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_black_endtable": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_black_glass_cabinet": [
@@ -7048,10 +7283,13 @@
 		"luphieclutteredmod:luphie_blue_mushroom_trapdoor": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"luphieclutteredmod:luphie_briefcase": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"luphieclutteredmod:luphie_brown_armchair": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
-		"luphieclutteredmod:luphie_brown_desk": [
+		"luphieclutteredmod:luphie_bulletin_board": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_bunny_book_ends": [
@@ -7063,19 +7301,10 @@
 		"luphieclutteredmod:luphie_button_stool": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
-		"luphieclutteredmod:luphie_caged_bulb": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
 		"luphieclutteredmod:luphie_calico_cat_purple_bookshelf": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_card_index": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_cat_counter_a": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_cat_kitchen_counter_b": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_cat_kitchen_table": [
@@ -7087,9 +7316,6 @@
 		"luphieclutteredmod:luphie_cauldron_poster": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
-		"luphieclutteredmod:luphie_china_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
 		"luphieclutteredmod:luphie_choco_mint_wallpaper_1": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -7099,13 +7325,13 @@
 		"luphieclutteredmod:luphie_classic_mini_table": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"luphieclutteredmod:luphie_classic_radio": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"luphieclutteredmod:luphie_cluttered_cat_mugs": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
-		"luphieclutteredmod:luphie_cluttered_desk": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_cluttered_havana_cabinet": [
+		"luphieclutteredmod:luphie_cluttered_green_desk": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_cluttered_seltzer_cans": [
@@ -7196,12 +7422,6 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_decorative_mushroom_block": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_dorado_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_dorado_cabinet_cluttered": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_drying_herb_garland": [
@@ -7417,13 +7637,7 @@
 		"luphieclutteredmod:luphie_green_checkered_block": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
-		"luphieclutteredmod:luphie_green_desk": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
 		"luphieclutteredmod:luphie_green_door": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_green_endtable": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_green_fence": [
@@ -7459,9 +7673,6 @@
 		"luphieclutteredmod:luphie_green_wood": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
-		"luphieclutteredmod:luphie_greener_nightstand": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
 		"luphieclutteredmod:luphie_halloween_wallpaper_a": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -7489,9 +7700,6 @@
 		"luphieclutteredmod:luphie_hanging_pottery_shelves": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
-		"luphieclutteredmod:luphie_havana_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
 		"luphieclutteredmod:luphie_heart_armchair": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -7516,6 +7724,9 @@
 		"luphieclutteredmod:luphie_jack_o_lantern_bookshelf": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"luphieclutteredmod:luphie_jam_jar_pyramid": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"luphieclutteredmod:luphie_key": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -7525,28 +7736,13 @@
 		"luphieclutteredmod:luphie_lemon_armchair": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"luphieclutteredmod:luphie_lemon_table": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"luphieclutteredmod:luphie_light_blue_armchair": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_light_gray_armchair": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_light_green_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_light_green_glass_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_light_green_inner_corner_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_light_green_mini_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_light_green_outer_corner_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_light_green_shelf_cabinet": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_lime_armchair": [
@@ -7576,9 +7772,6 @@
 		"luphieclutteredmod:luphie_mango_armchair": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
-		"luphieclutteredmod:luphie_mermaid_dresser": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
 		"luphieclutteredmod:luphie_mermaid_pearl": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -7588,6 +7781,9 @@
 		"luphieclutteredmod:luphie_mini_hanging_terrariums": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"luphieclutteredmod:luphie_mini_jam_jar_cube": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"luphieclutteredmod:luphie_moon_string": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -7595,6 +7791,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_mushroom_bookshelf": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"luphieclutteredmod:luphie_mushroom_chest": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_mushroom_door": [
@@ -7609,7 +7808,7 @@
 		"luphieclutteredmod:luphie_mushroom_terrarium": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
-		"luphieclutteredmod:luphie_nightstand": [
+		"luphieclutteredmod:luphie_mushroom_wardrobe": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_nightstand_knick_knacks": [
@@ -7666,13 +7865,7 @@
 		"luphieclutteredmod:luphie_pastel_wall_bookshelf": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
-		"luphieclutteredmod:luphie_pastel_wardrobe": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
 		"luphieclutteredmod:luphie_pastry_display_case": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_periwinkle_endtable": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_picnic_basket": [
@@ -7690,22 +7883,10 @@
 		"luphieclutteredmod:luphie_pink_button": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
-		"luphieclutteredmod:luphie_pink_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_pink_counter": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_pink_endtable": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
 		"luphieclutteredmod:luphie_pink_fence": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_pink_fence_gate": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_pink_glass_cabinet": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_pink_glowshroom_terrarium": [
@@ -7714,37 +7895,13 @@
 		"luphieclutteredmod:luphie_pink_heart_door": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
-		"luphieclutteredmod:luphie_pink_inner_corner_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_pink_inner_corner_counter": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_pink_left_outer_corner_counter": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
 		"luphieclutteredmod:luphie_pink_log": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_pink_mini_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_pink_outer_corner_cabinet": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_pink_planks": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_pink_pressure_plate": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_pink_right_outer_corner_counter": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_pink_shelf_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_pink_sink_counter": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_pink_slab": [
@@ -7849,7 +8006,13 @@
 		"luphieclutteredmod:luphie_rose_endtable": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"luphieclutteredmod:luphie_rovers_briefcase": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"luphieclutteredmod:luphie_rovers_mug": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"luphieclutteredmod:luphie_rovers_stool": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_row_of_small_books": [
@@ -7930,12 +8093,6 @@
 		"luphieclutteredmod:luphie_sunflower_garland": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
-		"luphieclutteredmod:luphie_sweetheart_counter_a": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_sweetheart_counter_b": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
 		"luphieclutteredmod:luphie_sweetheart_kitchen_table": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -7957,6 +8114,9 @@
 		"luphieclutteredmod:luphie_tea_kettle": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"luphieclutteredmod:luphie_unliving_chair": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"luphieclutteredmod:luphie_vase_purple_bookshelf": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -7975,34 +8135,10 @@
 		"luphieclutteredmod:luphie_white_armchair": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
-		"luphieclutteredmod:luphie_white_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_white_glass_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_white_inner_corner_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_white_mini_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_white_outer_corner_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_white_shelf_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
 		"luphieclutteredmod:luphie_wine_bottle_rack": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_wine_bottles": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_wood_endtable": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_worn_dorado_cabinet": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_yellow_armchair": [
@@ -8014,13 +8150,13 @@
 		"luphieclutteredmod:luphie_yellow_button": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"luphieclutteredmod:luphie_yellow_cabinet": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"luphieclutteredmod:luphie_yellow_checkered_block": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_yellow_door": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"luphieclutteredmod:luphie_yellow_endtable": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_yellow_fence": [
@@ -8029,19 +8165,34 @@
 		"luphieclutteredmod:luphie_yellow_fence_gate": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"luphieclutteredmod:luphie_yellow_glass_cabinet": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"luphieclutteredmod:luphie_yellow_glowshroom_terrarium": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"luphieclutteredmod:luphie_yellow_inner_corner_cabinet": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_yellow_log": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"luphieclutteredmod:luphie_yellow_mini_cabinet": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"luphieclutteredmod:luphie_yellow_notepad": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"luphieclutteredmod:luphie_yellow_outer_corner_cabinet": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_yellow_planks": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_yellow_pressure_plate": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"luphieclutteredmod:luphie_yellow_shelf_cabinet": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:luphie_yellow_slab": [
@@ -8059,7 +8210,25 @@
 		"luphieclutteredmod:luphie_yellow_wood": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"luphieclutteredmod:luphiebunny_plushie": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"luphieclutteredmod:pastel_blue_puzzle_piece_table": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"luphieclutteredmod:pastel_pink_puzzle_piece_table": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"luphieclutteredmod:pastel_purple_puzzle_piece_table": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"luphieclutteredmod:pastel_yellow_flower_shelf_candle": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"luphieclutteredmod:pastel_yellow_flowershelf": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"luphieclutteredmod:pastel_yellow_puzzle_piece_table": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:pink_flower_shelf": [
@@ -8074,9 +8243,6 @@
 		"luphieclutteredmod:plant_ladder": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
-		"luphieclutteredmod:purple_cabinet": [
-			"\u00a7eCrafted by: \u00a77Artificer",
-		],
 		"luphieclutteredmod:purple_flower_shelf": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -8087,6 +8253,12 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:red_birdhouse": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"luphieclutteredmod:red_puzzle_piece_table": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"luphieclutteredmod:red_sand_seal_plush": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:red_tarrey_town_planter": [
@@ -8155,6 +8327,9 @@
 		"luphieclutteredmod:stripped_luphie_yellow_wood": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"luphieclutteredmod:tarrey_town_stove": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"luphieclutteredmod:unpainted_birdhouse": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -8162,6 +8337,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:yellow_flower_shelf_candle": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"luphieclutteredmod:yellow_puzzle_piece_table": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"luphieclutteredmod:yellow_tarrey_town_planter": [
@@ -8192,6 +8370,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"magistuarmory:copper_chainmorgenstern": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"magistuarmory:copper_chivalrylance": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"magistuarmory:copper_claymore": [
@@ -8263,6 +8444,9 @@
 		"magistuarmory:diamond_chainmorgenstern": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"magistuarmory:diamond_chivalrylance": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"magistuarmory:diamond_claymore": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -8326,6 +8510,9 @@
 		"magistuarmory:gold_chainmorgenstern": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"magistuarmory:gold_chivalrylance": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"magistuarmory:gold_claymore": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -8374,6 +8561,15 @@
 		"magistuarmory:gold_zweihander": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"magistuarmory:gothic_boots": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"magistuarmory:gothic_chestplate": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"magistuarmory:gothic_leggings": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"magistuarmory:hilt": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -8384,6 +8580,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"magistuarmory:iron_chainmorgenstern": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"magistuarmory:iron_chivalrylance": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"magistuarmory:iron_claymore": [
@@ -8434,12 +8633,33 @@
 		"magistuarmory:iron_zweihander": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"magistuarmory:jousting_boots": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"magistuarmory:jousting_chestplate": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"magistuarmory:jousting_leggings": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"magistuarmory:kettlehat": [
+		],
+		"magistuarmory:knight_boots": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"magistuarmory:knight_chestplate": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"magistuarmory:knight_leggings": [
+			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"magistuarmory:lamellar_rows": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"magistuarmory:leather_strip": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"magistuarmory:longbow": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"magistuarmory:maximilian_boots": [
@@ -8525,12 +8745,11 @@
 		],
 		"magistuarmory:small_steel_plate": [
 		],
-		"magistuarmory:steel_chain": [
+		"magistuarmory:stechhelm": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
-		"magistuarmory:steel_ingot": [
-		],
-		"magistuarmory:steel_nugget": [
+		"magistuarmory:steel_chain": [
+			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"magistuarmory:tin_ahlspiess": [
 			"\u00a7eCrafted by: \u00a77Artificer",
@@ -8539,6 +8758,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"magistuarmory:tin_chainmorgenstern": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"magistuarmory:tin_chivalrylance": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"magistuarmory:tin_claymore": [
@@ -8595,6 +8817,9 @@
 		"magistuarmory:wood_chainmorgenstern": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"magistuarmory:wood_chivalrylance": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"magistuarmory:wood_claymore": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -8645,8 +8870,6 @@
 		],
 		"magistuarmory:woolen_fabric": [
 			"\u00a7eCrafted by: \u00a77Artificer",
-		],
-		"magistuarmory:xivcenturyknight_boots": [
 		],
 		"magistuarmoryaddon:dark_maximilian_boots": [
 			"\u00a7eCrafted by: \u00a77Artificer",
@@ -9222,6 +9445,18 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwdoors:dark_oak_western_door": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwdoors:garage_black_door": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwdoors:garage_gray_door": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwdoors:garage_silver_door": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwdoors:garage_white_door": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwdoors:iron_portcullis": [
@@ -10145,6 +10380,12 @@
 		"mcwholidays:fairy_garland_wall_deco": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwholidays:flat_dirt_gravestone": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwholidays:flat_gravestone": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwholidays:garland": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -10188,6 +10429,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwholidays:golden_balloon": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwholidays:gravestone": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwholidays:gray_ornament": [
@@ -10556,6 +10800,12 @@
 		"mcwholidays:skeleton_balloon": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwholidays:slanted_gravestone": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwholidays:small_gravestone": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwholidays:small_pumpkin": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -10643,6 +10893,9 @@
 		"mcwholidays:spooky_cobweb": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwholidays:square_gravestone": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwholidays:standing_broomstick": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -10665,6 +10918,12 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwholidays:stocking_wall_deco_2": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwholidays:stone_cross": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwholidays:tall_gravestone": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwholidays:three_potions": [
@@ -10799,6 +11058,9 @@
 		"mcwholidays:witch_hat_wall_deco_2": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwholidays:wooden_cross": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwholidays:wooden_sled": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -10913,6 +11175,9 @@
 		"mcwlights:chain_wall_lantern": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwlights:classic_street_lamp": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwlights:covered_lantern": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -10940,6 +11205,9 @@
 		"mcwlights:dark_oak_tiki_torch": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwlights:double_street_lamp": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwlights:festive_lantern": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -10947,6 +11215,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwlights:framed_torch": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwlights:garden_light": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwlights:glowstone_slab": [
@@ -10974,6 +11245,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwlights:jungle_tiki_torch": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwlights:lava_lamp": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwlights:light_blue_ceiling_light": [
@@ -11078,10 +11352,16 @@
 		"mcwlights:soul_birch_tiki_torch": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwlights:soul_classic_street_lamp": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwlights:soul_crimson_tiki_torch": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwlights:soul_dark_oak_tiki_torch": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwlights:soul_double_street_lamp": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwlights:soul_jungle_tiki_torch": [
@@ -11150,7 +11430,133 @@
 		"mcwpaths:acacia_planks_path": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwpaths:andesite_basket_weave_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:andesite_clover_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:andesite_diamond_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:andesite_dumble_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:andesite_honeycomb_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:andesite_running_bond": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:andesite_running_bond_path": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:andesite_running_bond_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:andesite_square_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwpaths:birch_planks_path": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:blackstone_basket_weave_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:blackstone_clover_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:blackstone_diamond_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:blackstone_dumble_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:blackstone_honeycomb_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:blackstone_running_bond": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:blackstone_running_bond_path": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:blackstone_running_bond_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:blackstone_square_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:brick_basket_weave_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:brick_clover_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:brick_diamond_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:brick_dumble_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:brick_honeycomb_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:brick_running_bond": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:brick_running_bond_path": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:brick_running_bond_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:brick_square_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:cobbled_deepslate_basket_weave_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:cobbled_deepslate_clover_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:cobbled_deepslate_diamond_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:cobbled_deepslate_dumble_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:cobbled_deepslate_honeycomb_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:cobbled_deepslate_running_bond": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:cobbled_deepslate_running_bond_path": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:cobbled_deepslate_running_bond_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:cobbled_deepslate_square_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:cobblestone_basket_weave_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:cobblestone_clover_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:cobblestone_diamond_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:cobblestone_dumble_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:cobblestone_honeycomb_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:cobblestone_square_paving": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwpaths:crimson_planks_path": [
@@ -11159,16 +11565,241 @@
 		"mcwpaths:dark_oak_planks_path": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwpaths:dark_prismarine_basket_weave_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:dark_prismarine_clover_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:dark_prismarine_diamond_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:dark_prismarine_dumble_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:dark_prismarine_honeycomb_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:dark_prismarine_running_bond": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:dark_prismarine_running_bond_path": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:dark_prismarine_running_bond_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:dark_prismarine_square_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:deepslate_basket_weave_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:deepslate_clover_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:deepslate_diamond_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:deepslate_dumble_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:deepslate_honeycomb_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:deepslate_running_bond": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:deepslate_running_bond_path": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:deepslate_running_bond_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:deepslate_square_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:diorite_basket_weave_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:diorite_clover_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:diorite_diamond_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:diorite_dumble_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:diorite_honeycomb_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:diorite_running_bond": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:diorite_running_bond_path": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:diorite_running_bond_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:diorite_square_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:granite_basket_weave_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:granite_clover_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:granite_diamond_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:granite_dumble_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:granite_honeycomb_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:granite_running_bond": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:granite_running_bond_path": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:granite_running_bond_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:granite_square_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwpaths:jungle_planks_path": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwpaths:mangrove_planks_path": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwpaths:mossy_cobblestone_basket_weave_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:mossy_cobblestone_clover_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:mossy_cobblestone_diamond_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:mossy_cobblestone_dumble_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:mossy_cobblestone_honeycomb_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:mossy_cobblestone_square_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:mossy_stone_running_bond": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:mossy_stone_running_bond_path": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:mossy_stone_running_bond_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:mud_brick_basket_weave_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:mud_brick_clover_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:mud_brick_diamond_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:mud_brick_dumble_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:mud_brick_honeycomb_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:mud_brick_running_bond": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:mud_brick_running_bond_path": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:mud_brick_running_bond_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:mud_brick_square_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwpaths:oak_planks_path": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwpaths:red_sandstone_basket_weave_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:red_sandstone_clover_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:red_sandstone_diamond_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:red_sandstone_dumble_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:red_sandstone_honeycomb_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:red_sandstone_running_bond": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:red_sandstone_running_bond_path": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:red_sandstone_running_bond_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:red_sandstone_square_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:sandstone_basket_weave_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:sandstone_clover_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:sandstone_diamond_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:sandstone_dumble_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:sandstone_honeycomb_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:sandstone_running_bond": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:sandstone_running_bond_path": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:sandstone_running_bond_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:sandstone_square_paving": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwpaths:spruce_planks_path": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:stone_running_bond": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:stone_running_bond_path": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwpaths:stone_running_bond_slab": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwpaths:warped_planks_path": [
@@ -11216,6 +11847,54 @@
 		"mcwroofs:acacia_upper_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwroofs:andesite_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:andesite_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:andesite_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:andesite_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:andesite_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:andesite_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:andesite_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:base_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:base_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:base_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:base_roof_block": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:base_roof_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:base_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:base_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:base_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:base_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwroofs:birch_attic_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -11258,13 +11937,229 @@
 		"mcwroofs:birch_upper_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwroofs:black_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_concrete_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_concrete_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_concrete_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_concrete_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_concrete_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_concrete_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_concrete_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_roof_block": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_roof_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwroofs:black_striped_awning": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_terracotta_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_terracotta_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_terracotta_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_terracotta_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_terracotta_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_terracotta_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_terracotta_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:black_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blackstone_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blackstone_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blackstone_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blackstone_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blackstone_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blackstone_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blackstone_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blue_concrete_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blue_concrete_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blue_concrete_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blue_concrete_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blue_concrete_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blue_concrete_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blue_concrete_upper_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwroofs:blue_striped_awning": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwroofs:blue_terracotta_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blue_terracotta_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blue_terracotta_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blue_terracotta_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blue_terracotta_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blue_terracotta_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:blue_terracotta_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:bricks_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:bricks_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:bricks_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:bricks_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:bricks_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:bricks_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:bricks_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:brown_concrete_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:brown_concrete_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:brown_concrete_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:brown_concrete_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:brown_concrete_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:brown_concrete_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:brown_concrete_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwroofs:brown_striped_awning": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:brown_terracotta_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:brown_terracotta_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:brown_terracotta_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:brown_terracotta_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:brown_terracotta_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:brown_terracotta_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:brown_terracotta_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cobblestone_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cobblestone_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cobblestone_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cobblestone_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cobblestone_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cobblestone_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cobblestone_upper_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwroofs:crimson_attic_roof": [
@@ -11309,7 +12204,49 @@
 		"mcwroofs:crimson_upper_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwroofs:cyan_concrete_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cyan_concrete_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cyan_concrete_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cyan_concrete_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cyan_concrete_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cyan_concrete_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cyan_concrete_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwroofs:cyan_striped_awning": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cyan_terracotta_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cyan_terracotta_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cyan_terracotta_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cyan_terracotta_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cyan_terracotta_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cyan_terracotta_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:cyan_terracotta_upper_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwroofs:dark_oak_attic_roof": [
@@ -11354,10 +12291,205 @@
 		"mcwroofs:dark_oak_upper_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwroofs:dark_prismarine_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:dark_prismarine_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:dark_prismarine_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:dark_prismarine_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:dark_prismarine_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:dark_prismarine_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:dark_prismarine_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:deepslate_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:deepslate_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:deepslate_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:deepslate_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:deepslate_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:deepslate_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:deepslate_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:diorite_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:diorite_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:diorite_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:diorite_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:diorite_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:diorite_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:diorite_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:granite_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:granite_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:granite_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:granite_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:granite_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:granite_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:granite_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_concrete_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_concrete_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_concrete_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_concrete_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_concrete_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_concrete_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_concrete_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_roof_block": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_roof_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwroofs:gray_striped_awning": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwroofs:gray_terracotta_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_terracotta_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_terracotta_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_terracotta_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_terracotta_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_terracotta_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_terracotta_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:gray_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:green_concrete_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:green_concrete_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:green_concrete_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:green_concrete_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:green_concrete_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:green_concrete_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:green_concrete_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwroofs:green_striped_awning": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:green_terracotta_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:green_terracotta_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:green_terracotta_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:green_terracotta_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:green_terracotta_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:green_terracotta_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:green_terracotta_upper_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwroofs:gutter_base": [
@@ -11504,16 +12636,211 @@
 		"mcwroofs:jungle_upper_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwroofs:light_blue_concrete_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_blue_concrete_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_blue_concrete_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_blue_concrete_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_blue_concrete_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_blue_concrete_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_blue_concrete_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwroofs:light_blue_striped_awning": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_blue_terracotta_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_blue_terracotta_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_blue_terracotta_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_blue_terracotta_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_blue_terracotta_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_blue_terracotta_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_blue_terracotta_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_concrete_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_concrete_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_concrete_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_concrete_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_concrete_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_concrete_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_concrete_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_roof_block": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_roof_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwroofs:light_gray_striped_awning": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwroofs:light_gray_terracotta_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_terracotta_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_terracotta_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_terracotta_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_terracotta_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_terracotta_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_terracotta_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:light_gray_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:lime_concrete_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:lime_concrete_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:lime_concrete_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:lime_concrete_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:lime_concrete_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:lime_concrete_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:lime_concrete_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwroofs:lime_striped_awning": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwroofs:lime_terracotta_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:lime_terracotta_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:lime_terracotta_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:lime_terracotta_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:lime_terracotta_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:lime_terracotta_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:lime_terracotta_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:magenta_concrete_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:magenta_concrete_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:magenta_concrete_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:magenta_concrete_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:magenta_concrete_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:magenta_concrete_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:magenta_concrete_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwroofs:magenta_striped_awning": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:magenta_terracotta_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:magenta_terracotta_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:magenta_terracotta_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:magenta_terracotta_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:magenta_terracotta_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:magenta_terracotta_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:magenta_terracotta_upper_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwroofs:mangrove_attic_roof": [
@@ -11558,6 +12885,48 @@
 		"mcwroofs:mangrove_upper_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwroofs:mud_brick_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:mud_brick_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:mud_brick_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:mud_brick_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:mud_brick_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:mud_brick_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:mud_brick_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:nether_bricks_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:nether_bricks_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:nether_bricks_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:nether_bricks_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:nether_bricks_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:nether_bricks_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:nether_bricks_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwroofs:oak_attic_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -11600,22 +12969,274 @@
 		"mcwroofs:oak_upper_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwroofs:orange_concrete_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:orange_concrete_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:orange_concrete_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:orange_concrete_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:orange_concrete_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:orange_concrete_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:orange_concrete_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwroofs:orange_striped_awning": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:orange_terracotta_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:orange_terracotta_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:orange_terracotta_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:orange_terracotta_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:orange_terracotta_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:orange_terracotta_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:orange_terracotta_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:pink_concrete_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:pink_concrete_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:pink_concrete_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:pink_concrete_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:pink_concrete_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:pink_concrete_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:pink_concrete_upper_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwroofs:pink_striped_awning": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwroofs:pink_terracotta_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:pink_terracotta_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:pink_terracotta_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:pink_terracotta_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:pink_terracotta_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:pink_terracotta_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:pink_terracotta_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:prismarine_brick_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:prismarine_brick_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:prismarine_brick_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:prismarine_brick_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:prismarine_brick_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:prismarine_brick_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:prismarine_brick_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:purple_concrete_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:purple_concrete_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:purple_concrete_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:purple_concrete_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:purple_concrete_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:purple_concrete_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:purple_concrete_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwroofs:purple_striped_awning": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:purple_terracotta_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:purple_terracotta_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:purple_terracotta_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:purple_terracotta_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:purple_terracotta_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:purple_terracotta_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:purple_terracotta_upper_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwroofs:rain_gutter": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwroofs:red_concrete_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_concrete_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_concrete_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_concrete_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_concrete_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_concrete_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_concrete_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_nether_bricks_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_nether_bricks_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_nether_bricks_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_nether_bricks_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_nether_bricks_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_nether_bricks_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_nether_bricks_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_sandstone_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_sandstone_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_sandstone_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_sandstone_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_sandstone_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_sandstone_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_sandstone_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwroofs:red_striped_awning": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwroofs:red_terracotta_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_terracotta_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_terracotta_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_terracotta_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_terracotta_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_terracotta_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:red_terracotta_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwroofs:roofing_hammer": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:sandstone_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:sandstone_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:sandstone_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:sandstone_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:sandstone_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:sandstone_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:sandstone_upper_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwroofs:spruce_attic_roof": [
@@ -11658,6 +13279,27 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwroofs:spruce_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:stone_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:stone_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:stone_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:stone_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:stone_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:stone_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:stone_upper_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwroofs:thatch_attic_roof": [
@@ -11723,7 +13365,118 @@
 		"mcwroofs:warped_upper_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"mcwroofs:white_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_concrete_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_concrete_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_concrete_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_concrete_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_concrete_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_concrete_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_concrete_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_roof_block": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_roof_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_terracotta_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_terracotta_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_terracotta_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_terracotta_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_terracotta_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_terracotta_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_terracotta_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:white_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:yellow_concrete_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:yellow_concrete_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:yellow_concrete_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:yellow_concrete_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:yellow_concrete_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:yellow_concrete_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:yellow_concrete_upper_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"mcwroofs:yellow_striped_awning": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:yellow_terracotta_attic_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:yellow_terracotta_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:yellow_terracotta_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:yellow_terracotta_steep_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:yellow_terracotta_top_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:yellow_terracotta_upper_lower_roof": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwroofs:yellow_terracotta_upper_steep_roof": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwtrpdoors:acacia_bamboo_trapdoor": [
@@ -12021,6 +13774,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwtrpdoors:metal_trapdoor": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"mcwtrpdoors:metal_warning_trapdoor": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"mcwtrpdoors:oak_bamboo_trapdoor": [
@@ -13014,6 +14770,10 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"minecraft:air": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"minecraft:andesite": [
+			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"minecraft:anvil": [
 			"\u00a7eCrafted by: \u00a77Artificer",
@@ -13025,6 +14785,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"minecraft:bone_block": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"minecraft:bone_meal": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"minecraft:book": [
@@ -13118,6 +14881,9 @@
 		"minecraft:diamond_sword": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"minecraft:diorite": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"minecraft:feather": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -13146,6 +14912,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"minecraft:golden_sword": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"minecraft:granite": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"minecraft:grindstone": [
@@ -13263,6 +15032,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"minecraft:soul_lantern": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"minecraft:spyglass": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"minecraft:stick": [
@@ -13463,6 +15235,9 @@
 		"pyrotastic:fireworks_crate": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"quark:white_stool": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"reinfbarrel:copper_barrel": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -13514,7 +15289,11 @@
 		"smallships:birch_galley": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"smallships:cannon": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"smallships:cannon_ball": [
+			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"smallships:dark_oak_brigg": [
 			"\u00a7eCrafted by: \u00a77Artificer",
@@ -13573,6 +15352,12 @@
 		"supplementaries:altimeter": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"supplementaries:ash": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:ash_brick": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"supplementaries:ash_bricks": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -13580,6 +15365,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:ash_bricks_stairs": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:ash_bricks_vertical_slab": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:ash_bricks_wall": [
@@ -13603,10 +15391,17 @@
 		"supplementaries:blackstone_tile_stairs": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"supplementaries:blackstone_tile_vertical_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"supplementaries:blackstone_tile_wall": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:bomb": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:brass_lantern": [
+			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:bubble_blower": [
 			"\u00a7eCrafted by: \u00a77Artificer",
@@ -13824,16 +15619,28 @@
 		"supplementaries:candle_holder_red": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"supplementaries:candle_holder_soul": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:candle_holder_spectacle": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"supplementaries:candle_holder_white": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:candle_holder_yellow": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"supplementaries:candy": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"supplementaries:checker_block": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:checker_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:checker_vertical_slab": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:clock_block": [
@@ -13866,6 +15673,12 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:doormat": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:end_stone_lamp": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:faucet": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:feather_block": [
@@ -13932,6 +15745,7 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:fodder": [
+			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:globe": [
 			"\u00a7eCrafted by: \u00a77Artificer",
@@ -13939,7 +15753,13 @@
 		"supplementaries:globe_sepia": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"supplementaries:goblet": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"supplementaries:gold_door": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:gold_gate": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:gold_trapdoor": [
@@ -13999,7 +15819,19 @@
 		"supplementaries:lapis_bricks_stairs": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"supplementaries:lapis_bricks_vertical_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"supplementaries:lapis_bricks_wall": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:lead_door": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:lead_lantern": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:lead_trapdoor": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:lock_block": [
@@ -14053,7 +15885,16 @@
 		"supplementaries:luphieclutteredmod/sign_post_luphie_yellow": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"supplementaries:netherite_door": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:netherite_trapdoor": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"supplementaries:notice_board": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:pancake": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:pedestal": [
@@ -14065,13 +15906,37 @@
 		"supplementaries:planter_rich": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"supplementaries:planter_rich_soul": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:pulley_block": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"supplementaries:redstone_illuminator": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:rope": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:sack": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:sconce": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"supplementaries:sconce_ender": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:sconce_glow": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:sconce_green": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"supplementaries:sconce_lever": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:sconce_nether_brass": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:sconce_soul": [
@@ -14119,12 +15984,19 @@
 		"supplementaries:soap": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"supplementaries:soap_block": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"supplementaries:speaker_block": [
+			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:spoornpink/hanging_sign_pink_blossom": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:spoornpink/sign_post_pink_blossom": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:spring_launcher": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:statue": [
@@ -14142,6 +16014,9 @@
 		"supplementaries:stone_tile_stairs": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"supplementaries:stone_tile_vertical_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"supplementaries:stone_tile_wall": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -14154,6 +16029,9 @@
 		"supplementaries:timber_frame": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"supplementaries:turn_table": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"supplementaries:vinery/hanging_sign_cherry": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -14161,6 +16039,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"supplementaries:wind_vane": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"supplementaries:wrench": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"table_top_craft:acacia_chess": [
@@ -14646,6 +16527,9 @@
 		"twigs:brown_silt_shingles": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"twigs:calcite_slab": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"twigs:calcite_stairs": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -14677,6 +16561,30 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"twigs:copper_pillar": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"twigs:cracked_bricks": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"twigs:cracked_cobblestone_bricks": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"twigs:cracked_polished_bloodstone_bricks": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"twigs:cracked_polished_calcite_bricks": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"twigs:cracked_polished_rhyolite_bricks": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"twigs:cracked_polished_schist_bricks": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"twigs:cracked_polished_tuff_bricks": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"twigs:cracked_silt_bricks": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"twigs:crimson_roots_paper_lantern": [
@@ -14953,6 +16861,9 @@
 		"twigs:polished_bloodstone_stairs": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"twigs:polished_calcite": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"twigs:polished_calcite_brick_slab": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -15011,6 +16922,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"twigs:polished_schist_stairs": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"twigs:polished_tuff": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"twigs:polished_tuff_brick_slab": [
@@ -15100,6 +17014,9 @@
 		"twigs:silt": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
+		"twigs:silt_brick": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
 		"twigs:silt_brick_slab": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
@@ -15158,6 +17075,9 @@
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"twigs:stone_column": [
+			"\u00a7eCrafted by: \u00a77Artificer",
+		],
+		"twigs:tuff_slab": [
 			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"twigs:tuff_stairs": [
@@ -15373,6 +17293,9 @@
 		],
 		"wizards:frost_robe_legs": [
 			"\u00a7eCrafted by: \u00a77Alchemist",
+		],
+		"wizards:wand_novice": [
+			"\u00a7eCrafted by: \u00a77Artificer",
 		],
 		"wizards:wizard_robe_chest": [
 			"\u00a7eCrafted by: \u00a77Alchemist",

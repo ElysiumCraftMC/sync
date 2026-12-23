@@ -238,18 +238,8 @@
    "origin.elysium.class/miner/5.description": "Signore dei Materiali",
    "power.elysium.class/miner/foraging.name": "Tocco Abissale",
    "power.elysium.class/miner/foraging.description": "Hai il dono di estrare i cristalli dalle profondità dell'Abisso.",
-   "power.elysium.class/miner/lumen/0.name": "Lumen I",
-   "power.elysium.class/miner/lumen/1.name": "Lumen II",
-   "power.elysium.class/miner/lumen/2.name": "Lumen III",
-   "power.elysium.class/miner/lumen/3.name": "Lumen IV",
-   "power.elysium.class/miner/lumen/4.name": "Lumen V",
-   "power.elysium.class/miner/lumen/5.name": "Lumen VI",
-   "power.elysium.class/miner/lumen/0.description": "Illumina la via dei tuoi compagni garantendogli di vedere al buio",
-   "power.elysium.class/miner/lumen/1.description": "Illumina la via dei tuoi compagni garantendogli di vedere al buio",
-   "power.elysium.class/miner/lumen/2.description": "Illumina la via dei tuoi compagni garantendogli di vedere al buio",
-   "power.elysium.class/miner/lumen/3.description": "Illumina la via dei tuoi compagni garantendogli di vedere al buio",
-   "power.elysium.class/miner/lumen/4.description": "Illumina la via dei tuoi compagni garantendogli di vedere al buio",
-   "power.elysium.class/miner/lumen/5.description": "Illumina la via dei tuoi compagni garantendogli di vedere al buio",
+   "power.elysium.class/miner/lumen.name": "Lumen",
+   "power.elysium.class/miner/lumen.description": "Illumina la via dei tuoi compagni garantendogli di vedere al buio",
 
 
 
@@ -594,5 +584,8 @@
 
    "item.elysium.rusty_key" : "Ancient Key",
    "item.elysium.rusty_key_fragment" : "Ancient Key Fragment",
-   "spell.elysium.infinity_crescendo.name": "Infinity Crescendo"
+   "spell.elysium.infinity_crescendo.name": "Infinity Crescendo",
+
+   "trinkets.slot.head.pipe_head": "Cigar",
+   "trinkets.slot.chest.pipe_chest": "Pipe"
 }
