@@ -112,13 +112,13 @@
 	*/
 	dimensionGamemodes: {
 		"elysium:default": "survival",
-		"elysium:abyss": "adventure",
-		"elysium:challenge": "adventure",
+		"elysium:mine": "adventure",
+		"elysium:heat": "adventure",
 		"elysium:dark": "adventure",
 		"elysium:arena": "adventure",
 		"elysium:war": "adventure",
 		"elysium:soccer": "adventure",
-		"elysium:kobold_village": "adventure",
+		"elysium:village": "adventure",
 		"minecraft:the_end": "adventure",
 	},
 	// Configuration for the ""simple"" anti-cheat

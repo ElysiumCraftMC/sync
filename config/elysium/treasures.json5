@@ -1,0 +1,26 @@
+{
+	/* An object of `<id_item> - percentage` pairs.
+	   Example:
+	   treasures: {
+	   	"minecraft:dirt": 0.2,
+	   }
+	*/
+	treasures: { 
+  
+"graveyard:corruption": 1,
+"naturalist:glow_goop": 1,
+"miskatonicmysteries:iridescent_pearl": 1,
+"bosses_of_mass_destruction:blazing_eye": 1,
+"bosses_of_mass_destruction:ancient_anima": 1,
+"bosses_of_mass_destruction:obsidian_heart": 1,
+"miskatonicmysteries:resonate_ooze": 1,
+"byg:ametrine_gems": 1
+  
+	},
+	/* Number of tries
+	*/
+	maxTries: 10,
+	/* Max count of treasure extracted per-chest
+	*/
+	maxTreasureExtractedPerChest: 5,
+}
