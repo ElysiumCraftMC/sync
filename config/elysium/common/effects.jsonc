@@ -1,0 +1,13 @@
+{
+  "fire_endurance_bonus": -0.1,
+  "strength": 0.1,
+  "weakness_malus": -0.1,
+  "fire_spell_power_bonus": 0.1,
+  "frost_spell_power_bonus": 0.1,
+  "arcane_spell_power_bonus": 0.1,
+  "holy_spell_power_bonus": 0.1,
+  "impact_power_bonus": 0.1,
+  "critical_damage_power_bonus": 0.1,
+  "critical_chance_power_bonus": 0.1,
+  "haste_spell_power_bonus": 0.1
+}

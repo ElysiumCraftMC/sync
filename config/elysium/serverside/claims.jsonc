@@ -1,0 +1,36 @@
+//enableDreamingFixes: DreamingCode's edits to goml, reimplemented as mixins
+//enableClaimModifications: Invasive modifications to goml's claim system to allow taxes ( Using new blocks is too easy :3 )
+//spawnPosition: The center block position of the spawn
+//yDistanceBetweenBorders: The y distance between claims borders, this option depends on dreamingGomlFixes
+//xzDistanceBetweenBorders: The xz distance between claims borders, this option depends on dreamingGomlFixes
+//daysAfterAdminClaim: After how many days the admin claim drops
+//hourInactiveClaim: After how many hours the inactive claim pops
+//carpenterContractDays: Duration of carpenter contract
+//
+//taxes: Tax-related configurations
+//> minimumFee: The minimum tax fee
+//> maximumFee: The maximum tax fee
+//> startDistanceDecrease: The base distance where the tax should start decrease
+//> finalDistanceDecrease: After this distance the taxes will all the same
+//> claimScreenInputCycleTime: Time in seconds that the input slot takes to switch to the next item, -1 to never switch
+{
+  "enableDreamingFixes": true,
+  "enableClaimModifications": true,
+  "spawnPosition": {
+    x: -426,
+    y: 76,
+    z: 4859
+  },
+  "yDistanceBetweenBorders": 100,
+  "xzDistanceBetweenBorders": 9,
+  "daysAfterAdminClaim": 10,
+  "hourInactiveClaim": 2.0,
+  "carpenterContractDays": 5,
+  "taxes": {
+    "minimumFee": 3,
+    "maximumFee": 19,
+    "startDistanceDecrease": 700,
+    "finalDistanceDecrease": 1500,
+    "claimScreenInputCycleTime": 5
+  }
+}

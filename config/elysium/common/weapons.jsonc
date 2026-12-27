@@ -1,0 +1,832 @@
+//OPERATION  0 -> Addition, 1 -> Multiply base, 2 -> Multiply total
+{
+  "enable": true,
+  "weapons": {
+      "bakery:rolling_pin": {
+         "generic.attack_damage": 5.5,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 240
+      },
+      "davespotioneering:rudimentary_gauntlet": {
+         "generic.attack_damage": 4.5,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 240
+      },
+      "elysium:blacksmith_hammer": {
+         "generic.attack_damage": 4.5,
+         "generic.attack_speed": 1,
+         "generic.durability": 240
+      },
+      "elysium:bronze_axe": {
+         "generic.attack_damage": 0,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 200
+      },
+      "elysium:bronze_pickaxe": {
+         "generic.attack_damage": 5.5,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 200
+      },
+      "elysium:copper_axe": {
+         "generic.attack_damage": 0,
+         "generic.attack_speed": -2.4,
+         "generic.durability": 240
+      },
+      "elysium:copper_excavator": {
+         "generic.attack_damage": 0,
+         "generic.attack_speed": 1,
+         "generic.durability": 960
+      },
+      "elysium:copper_flute": {
+         "generic.durability": 240
+      },
+      "elysium:copper_hammer": {
+         "generic.attack_damage": 1,
+         "generic.attack_speed": 1,
+         "generic.durability": 960
+      },
+      "elysium:copper_hoe": {
+         "generic.attack_damage": 1,
+         "generic.attack_speed": 1,
+         "generic.durability": 240
+      },
+      "elysium:copper_pickaxe": {
+         "generic.attack_damage": 1,
+         "generic.attack_speed": 1.2,
+         "generic.durability": 240
+      },
+      "elysium:copper_shovel": {
+         "generic.attack_damage": 1,
+         "generic.attack_speed": 1,
+         "generic.durability": 240
+      },
+      "elysium:copper_sword": {
+         "generic.attack_damage": 4.5,
+         "generic.attack_speed": 1.6
+      },
+      "elysium:diamond_flute": {
+         "generic.durability": 2160
+      },
+      "elysium:gold_flute": {
+         "generic.durability": 960
+      },
+      "elysium:infinity_greatsword": {
+         "generic.attack_damage": 18,
+         "generic.attack_speed": 1.2
+      },
+      "elysium:infinity_knife": {
+         "generic.attack_damage": 14,
+         "generic.attack_speed": 1.8,
+         "generic.durability": 3840,
+         "generic.piercing": 20
+      },
+      "elysium:infinity_paxel": {
+         "generic.attack_damage": 1,
+         "generic.attack_speed": 1.2
+      },
+      "elysium:infinity_staff": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 3840,
+         "spell_power:arcane": 5.5,
+         "spell_power:fire": 5.5,
+         "spell_power:frost": 5.5,
+         "spell_power:haste": 10,
+         "spell_power:healing": 5.5
+      },
+      "elysium:iron_flute": {
+         "generic.durability": 480
+      },
+      "elysium:saw": {
+         "generic.attack_damage": 4.5,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 240
+      },
+      "elysium:silver_axe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 1920
+      },
+      "elysium:silver_hoe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 3.0,
+         "generic.durability": 1920
+      },
+      "elysium:silver_pickaxe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 1920
+      },
+      "elysium:silver_shovel": {
+         "generic.attack_damage": 1,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 1920
+      },
+      "elysium:silver_sword": {
+         "generic.attack_damage": 5.5,
+         "generic.attack_speed": 1.6
+      },
+      "elysium:staff_arcane_t1": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 240,
+         "spell_power:arcane": 1.5
+      },
+      "elysium:staff_arcane_t2": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 480,
+         "spell_power:arcane": 2.25
+      },
+      "elysium:staff_arcane_t3": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 960,
+         "spell_power:arcane": 3.0
+      },
+      "elysium:staff_arcane_t4": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": -3.0,
+         "generic.durability": 1920,
+         "spell_power:arcane": 3.75
+      },
+      "elysium:staff_arcane_t5": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 3840,
+         "spell_power:arcane": 4.5
+      },
+      "elysium:staff_fire_t1": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 240,
+         "spell_power:fire": 1.5
+      },
+      "elysium:staff_fire_t2": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 480,
+         "spell_power:fire": 2.25
+      },
+      "elysium:staff_fire_t3": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 960,
+         "spell_power:fire": 3.0
+      },
+      "elysium:staff_fire_t4": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 1920,
+         "spell_power:fire": 3.75
+      },
+      "elysium:staff_fire_t5": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 3840,
+         "spell_power:fire": 4.5
+      },
+      "elysium:staff_frost_t1": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 240,
+         "spell_power:frost": 1.5
+      },
+      "elysium:staff_frost_t2": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 480,
+         "spell_power:frost": 2.25
+      },
+      "elysium:staff_frost_t3": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 960,
+         "spell_power:frost": 3.0
+      },
+      "elysium:staff_frost_t4": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 1920,
+         "spell_power:frost": 3.75
+      },
+      "elysium:staff_frost_t5": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 3840,
+         "spell_power:frost": 4.5
+      },
+      "elysium:staff_holy_t1": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 240,
+         "spell_power:healing": 1.5
+      },
+      "elysium:staff_holy_t2": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 480,
+         "spell_power:healing": 2.25
+      },
+      "elysium:staff_holy_t3": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 960,
+         "spell_power:healing": 3.0
+      },
+      "elysium:staff_holy_t4": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 1920,
+         "spell_power:healing": 3.75
+      },
+      "elysium:staff_holy_t5": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 3840,
+         "spell_power:healing": 4.5
+      },
+      "elysium:steel_axe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 960
+      },
+      "elysium:steel_hoe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 3.0,
+         "generic.durability": 960
+      },
+      "elysium:steel_pickaxe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.2,
+         "generic.durability": 960
+      },
+      "elysium:steel_shovel": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 960
+      },
+      "elysium:steel_sword": {
+         "generic.attack_damage": 5.5,
+         "generic.attack_speed": 1.6
+      },
+      "elysium:tin_axe": {
+         "generic.attack_damage": 1,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 120
+      },
+      "elysium:tin_excavator": {
+         "generic.attack_damage": 1,
+         "generic.attack_speed": 1,
+         "generic.durability": 480
+      },
+      "elysium:tin_flute": {
+         "generic.durability": 120
+      },
+      "elysium:tin_hammer": {
+         "generic.attack_damage": 1,
+         "generic.attack_speed": 1,
+         "generic.durability": 480
+      },
+      "elysium:tin_hoe": {
+         "generic.attack_damage": 1,
+         "generic.attack_speed": 3,
+         "generic.durability": 120
+      },
+      "elysium:tin_pickaxe": {
+         "generic.attack_damage": 1,
+         "generic.attack_speed": 1.2,
+         "generic.durability": 120
+      },
+      "elysium:tin_shovel": {
+         "generic.attack_damage": 1,
+         "generic.attack_speed": 1,
+         "generic.durability": 120
+      },
+      "elysium:tin_sword": {
+         "generic.attack_damage": 4,
+         "generic.attack_speed": 1.6
+      },
+      "farmersdelight:skillet": {
+         "generic.attack_damage": 4.5,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 240
+      },
+      "magistuarmory:club": {
+         "generic.attack_damage": 0,
+         "generic.attack_speed": 0.8,
+         "generic.durability": 940
+      },
+      "magistuarmory:copper_claymore": {
+         "generic.attack_damage": 8.37,
+         "generic.attack_speed": 1.23
+      },
+      "magistuarmory:copper_heavymace": {
+         "generic.attack_damage": 7.92,
+         "generic.attack_speed": 1.1
+      },
+      "magistuarmory:copper_katzbalger": {
+         "generic.attack_damage": 6.19,
+         "generic.attack_speed": 1.5,
+         "generic.piercing": 20
+      },
+      "magistuarmory:copper_morgenstern": {
+         "generic.attack_damage": 7.59,
+         "generic.attack_speed": 1.2
+      },
+      "magistuarmory:copper_ranseur": {
+         "generic.attack_damage": 6.24,
+         "generic.attack_speed": 1.07
+      },
+      "magistuarmory:copper_shortsword": {
+         "generic.attack_damage": 5.84,
+         "generic.attack_speed": 1.7,
+         "generic.piercing": 20
+      },
+      "magistuarmory:copper_stylet": {
+         "generic.attack_damage": 5.16,
+         "generic.attack_speed": 1.8,
+         "generic.piercing": 20
+      },
+      "magistuarmory:diamond_claymore": {
+         "generic.attack_damage": 10.99,
+         "generic.attack_speed": 1.16
+      },
+      "magistuarmory:diamond_heavymace": {
+         "generic.attack_damage": 10.52,
+         "generic.attack_speed": 1.0
+      },
+      "magistuarmory:diamond_katzbalger": {
+         "generic.attack_damage": 8.44,
+         "generic.attack_speed": 1.5,
+         "generic.piercing": 20
+      },
+      "magistuarmory:diamond_morgenstern": {
+         "generic.attack_damage": 10.3,
+         "generic.attack_speed": 1.1
+      },
+      "magistuarmory:diamond_ranseur": {
+         "generic.attack_damage": 9.23,
+         "generic.attack_speed": 1.07
+      },
+      "magistuarmory:diamond_shortsword": {
+         "generic.attack_damage": 7.97,
+         "generic.attack_speed": 1.7,
+         "generic.piercing": 20
+      },
+      "magistuarmory:diamond_stylet": {
+         "generic.attack_damage": 7.03,
+         "generic.attack_speed": 1.8,
+         "generic.piercing": 20
+      },
+      "magistuarmory:gold_claymore": {
+         "generic.attack_damage": 9.68,
+         "generic.attack_speed": 1.12
+      },
+      "magistuarmory:gold_heavymace": {
+         "generic.attack_damage": 9.2,
+         "generic.attack_speed": 0.95
+      },
+      "magistuarmory:gold_katzbalger": {
+         "generic.attack_damage": 7.31,
+         "generic.attack_speed": 1.5,
+         "generic.piercing": 20
+      },
+      "magistuarmory:gold_morgenstern": {
+         "generic.attack_damage": 8.98,
+         "generic.attack_speed": 1.05
+      },
+      "magistuarmory:gold_ranseur": {
+         "generic.attack_damage": 7.74,
+         "generic.attack_speed": 1.07
+      },
+      "magistuarmory:gold_shortsword": {
+         "generic.attack_damage": 6.92,
+         "generic.attack_speed": 1.7,
+         "generic.piercing": 20
+      },
+      "magistuarmory:gold_stylet": {
+         "generic.attack_damage": 6.09,
+         "generic.attack_speed": 1.8,
+         "generic.piercing": 20
+      },
+      "magistuarmory:iron_claymore": {
+         "generic.attack_damage": 9.02,
+         "generic.attack_speed": 1.19
+      },
+      "magistuarmory:iron_heavymace": {
+         "generic.attack_damage": 8.56,
+         "generic.attack_speed": 1.05
+      },
+      "magistuarmory:iron_katzbalger": {
+         "generic.attack_damage": 6.75,
+         "generic.attack_speed": 1.5,
+         "generic.piercing": 20
+      },
+      "magistuarmory:iron_morgenstern": {
+         "generic.attack_damage": 8.28,
+         "generic.attack_speed": 1.15
+      },
+      "magistuarmory:iron_ranseur": {
+         "generic.attack_damage": 6.99,
+         "generic.attack_speed": 1.07
+      },
+      "magistuarmory:iron_shortsword": {
+         "generic.attack_damage": 6.38,
+         "generic.attack_speed": 1.7,
+         "generic.piercing": 20
+      },
+      "magistuarmory:iron_stylet": {
+         "generic.attack_damage": 5.63,
+         "generic.attack_speed": 1.8,
+         "generic.piercing": 20
+      },
+      "magistuarmory:netherite_claymore": {
+         "generic.attack_damage": 12.3,
+         "generic.attack_speed": 1.16
+      },
+      "magistuarmory:netherite_heavymace": {
+         "generic.attack_damage": 11.98,
+         "generic.attack_speed": 0.9
+      },
+      "magistuarmory:netherite_katzbalger": {
+         "generic.attack_damage": 9.56,
+         "generic.attack_speed": 1.5,
+         "generic.piercing": 20
+      },
+      "magistuarmory:netherite_morgenstern": {
+         "generic.attack_damage": 11.76,
+         "generic.attack_speed": 1.0
+      },
+      "magistuarmory:netherite_ranseur": {
+         "generic.attack_damage": 9.73,
+         "generic.attack_speed": 1.07
+      },
+      "magistuarmory:netherite_shortsword": {
+         "generic.attack_damage": 9.03,
+         "generic.attack_speed": 1.7,
+         "generic.piercing": 20
+      },
+      "magistuarmory:netherite_stylet": {
+         "generic.attack_damage": 7.97,
+         "generic.attack_speed": 1.8,
+         "generic.piercing": 20
+      },
+      "magistuarmory:pitchfork": {
+         "generic.attack_damage": 4.5,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 240
+      },
+      "magistuarmory:rusted_bastardsword": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 2160
+      },
+      "magistuarmory:rusted_heavymace": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 2160
+      },
+      "magistuarmory:silver_claymore": {
+         "generic.attack_damage": 9.68,
+         "generic.attack_speed": 1.19
+      },
+      "magistuarmory:silver_heavymace": {
+         "generic.attack_damage": 9.2,
+         "generic.attack_speed": 1.05
+      },
+      "magistuarmory:silver_katzbalger": {
+         "generic.attack_damage": 7.31,
+         "generic.attack_speed": 1.5,
+         "generic.piercing": 20
+      },
+      "magistuarmory:silver_morgenstern": {
+         "generic.attack_damage": 8.98,
+         "generic.attack_speed": 1.15
+      },
+      "magistuarmory:silver_ranseur": {
+         "generic.attack_damage": 7.74,
+         "generic.attack_speed": 1.07
+      },
+      "magistuarmory:silver_shortsword": {
+         "generic.attack_damage": 6.91,
+         "generic.attack_speed": 1.7,
+         "generic.piercing": 20
+      },
+      "magistuarmory:silver_stylet": {
+         "generic.attack_damage": 6.09,
+         "generic.attack_speed": 1.8,
+         "generic.piercing": 20
+      },
+      "magistuarmory:tin_claymore": {
+         "generic.attack_damage": 7.71,
+         "generic.attack_speed": 1.19
+      },
+      "magistuarmory:tin_heavymace": {
+         "generic.attack_damage": 7.28,
+         "generic.attack_speed": 1.05
+      },
+      "magistuarmory:tin_katzbalger": {
+         "generic.attack_damage": 5.63,
+         "generic.attack_speed": 1.5,
+         "generic.piercing": 20
+      },
+      "magistuarmory:tin_morgenstern": {
+         "generic.attack_damage": 6.89,
+         "generic.attack_speed": 1.15
+      },
+      "magistuarmory:tin_ranseur": {
+         "generic.attack_damage": 5.5,
+         "generic.attack_speed": 1.07
+      },
+      "magistuarmory:tin_shortsword": {
+         "generic.attack_damage": 1.31,
+         "generic.attack_speed": 1.7,
+         "generic.piercing": 20
+      },
+      "magistuarmory:tin_stylet": {
+         "generic.attack_damage": 1.69,
+         "generic.attack_speed": 1.8,
+         "generic.piercing": 20
+      },
+      "magistuarmory:wood_claymore": {
+         "generic.attack_damage": 6.4,
+         "generic.attack_speed": 1.26
+      },
+      "magistuarmory:wood_heavymace": {
+         "generic.attack_damage": 6.0,
+         "generic.attack_speed": 1.15
+      },
+      "magistuarmory:wood_katzbalger": {
+         "generic.attack_damage": 3.5,
+         "generic.attack_speed": 1.5,
+         "generic.piercing": 20
+      },
+      "magistuarmory:wood_morgenstern": {
+         "generic.attack_damage": 5.5,
+         "generic.attack_speed": 1.25
+      },
+      "magistuarmory:wood_ranseur": {
+         "generic.attack_damage": 4.0,
+         "generic.attack_speed": 1.07
+      },
+      "magistuarmory:wood_shortsword": {
+         "generic.attack_damage": 4.25,
+         "generic.attack_speed": 1.7,
+         "generic.piercing": 20
+      },
+      "magistuarmory:wood_stylet": {
+         "generic.attack_damage": 3.75,
+         "generic.attack_speed": 1.8,
+         "generic.piercing": 20
+      },
+      "mcdw:hammer_stormlander": {
+         "generic.attack_damage": 0.5,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 1000
+      },
+      "mcdw:spear_venom_glaive": {
+         "generic.attack_damage": 16.0
+      },
+      "minecraft:diamond_axe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 1920
+      },
+      "minecraft:diamond_hoe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 1920
+      },
+      "minecraft:diamond_pickaxe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.2,
+         "generic.durability": 1920
+      },
+      "minecraft:diamond_shovel": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 1920
+      },
+      "minecraft:diamond_sword": {
+         "generic.attack_damage": 6.5,
+         "generic.attack_speed": 1.6
+      },
+      "minecraft:golden_axe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 960
+      },
+      "minecraft:golden_hoe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 960
+      },
+      "minecraft:golden_pickaxe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.2,
+         "generic.durability": 960
+      },
+      "minecraft:golden_shovel": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 960
+      },
+      "minecraft:golden_sword": {
+         "generic.attack_damage": 5.5,
+         "generic.attack_speed": 1.6
+      },
+      "minecraft:iron_axe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 480
+      },
+      "minecraft:iron_hoe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 3.0,
+         "generic.durability": 480
+      },
+      "minecraft:iron_pickaxe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.2,
+         "generic.durability": 480
+      },
+      "minecraft:iron_shovel": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 480
+      },
+      "minecraft:iron_sword": {
+         "generic.attack_damage": 5.0,
+         "generic.attack_speed": 1.6
+      },
+      "minecraft:netherite_axe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 2160
+      },
+      "minecraft:netherite_hoe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 4.0,
+         "generic.durability": 3840
+      },
+      "minecraft:netherite_pickaxe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.2,
+         "generic.durability": 3840
+      },
+      "minecraft:netherite_shovel": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 2160
+      },
+      "minecraft:netherite_sword": {
+         "generic.attack_damage": 7.5,
+         "generic.attack_speed": 1.6
+      },
+      "minecraft:stone_axe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 131
+      },
+      "minecraft:wooden_axe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 60
+      },
+      "minecraft:wooden_pickaxe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.2,
+         "generic.durability": 60
+      },
+      "minecraft:wooden_shovel": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 60
+      },
+      "minecraft:wooden_sword": {
+         "generic.attack_damage": 2.0,
+         "generic.attack_speed": 1.6
+      },
+      "mythicmobs:kobold_spear": {
+         "generic.attack_damage": 0.0,
+         "generic.attack_speed": 0.0
+      },
+      "onlyhammersandexcavators:diamond_excavator": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 7680
+      },
+      "onlyhammersandexcavators:diamond_hammer": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 7680
+      },
+      "onlyhammersandexcavators:emerald_excavator": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 15360
+      },
+      "onlyhammersandexcavators:emerald_hammer": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 15360
+      },
+      "onlyhammersandexcavators:gold_excavator": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 3940
+      },
+      "onlyhammersandexcavators:gold_hammer": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 3940
+      },
+      "onlyhammersandexcavators:iron_excavator": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 1920
+      },
+      "onlyhammersandexcavators:iron_hammer": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 1920
+      },
+      "soulsweapons:forlorn_scythe": {
+         "generic.attack_damage": 6
+      },
+      "soulsweapons:guts_sword": {
+         "generic.attack_damage": 6
+      },
+      "spellbladenext:orb_arcane": {
+         "generic.attack_damage": 3.0,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 1850,
+         "spell_power:arcane": 7.0,
+         "spell_power:haste": 0.5
+      },
+      "spellbladenext:orb_fire": {
+         "generic.attack_damage": 3.0,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 1850,
+         "spell_power:fire": 20.0,
+         "spell_power:haste": 0.5
+      },
+      "spellbladenext:orb_frost": {
+         "generic.attack_damage": 3.0,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 1850,
+         "spell_power:frost": 2.0,
+         "spell_power:haste": 0.5
+      },
+      "treeaxe:amethyst_treeaxe": {
+         "generic.attack_damage": 1,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 4260
+      },
+      "treeaxe:copper_treeaxe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 960
+      },
+      "treeaxe:diamond_treeaxe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 7680
+      },
+      "treeaxe:emerald_treeaxe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 15360
+      },
+      "treeaxe:gold_treeaxe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 3940
+      },
+      "treeaxe:iron_treeaxe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 1920
+      },
+      "treeaxe:netherite_treeaxe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.6,
+         "generic.durability": 15360
+      },
+      "treeaxe:wooden_treeaxe": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 480
+      },
+      "wizards:wand_novice": {
+         "generic.attack_damage": 1.0,
+         "generic.attack_speed": 1.0,
+         "generic.durability": 120,
+         "spell_power:arcane": 0.75,
+         "spell_power:fire": 0.75,
+         "spell_power:frost": 0.75,
+         "spell_power:healing": 0.75
+      }
+   }
+}

@@ -1,0 +1,351 @@
+//OPERATION  0 -> Addition, 1 -> Multiply base, 2 -> Multiply total
+{
+  "enable": true,
+  "shields": {
+      "magistuarmory:copper_buckler": {
+         "generic.armor": 4,
+         "generic.durability": 240
+      },
+      "magistuarmory:copper_ellipticalshield": {
+         "generic.armor": 4,
+         "generic.durability": 240,
+         "generic.knockback_resistance": 0.15
+      },
+      "magistuarmory:copper_heatershield": {
+         "generic.armor": 4,
+         "generic.durability": 240
+      },
+      "magistuarmory:copper_kiteshield": {
+         "generic.armor": 4,
+         "generic.durability": 240,
+         "generic.knockback_resistance": 0.15
+      },
+      "magistuarmory:copper_pavese": {
+         "generic.armor": 4,
+         "generic.durability": 240
+      },
+      "magistuarmory:copper_rondache": {
+         "generic.armor": 4,
+         "generic.durability": 240
+      },
+      "magistuarmory:copper_roundshield": {
+         "generic.armor": 4,
+         "generic.durability": 240
+      },
+      "magistuarmory:copper_target": {
+         "generic.armor": 4,
+         "generic.durability": 240
+      },
+      "magistuarmory:copper_tartsche": {
+         "generic.armor": 4,
+         "generic.durability": 240,
+         "generic.knockback_resistance": 0.15
+      },
+      "magistuarmory:diamond_buckler": {
+         "generic.armor": 7,
+         "generic.durability": 1920
+      },
+      "magistuarmory:diamond_ellipticalshield": {
+         "generic.armor": 7,
+         "generic.durability": 1920,
+         "generic.knockback_resistance": 0.30
+      },
+      "magistuarmory:diamond_heatershield": {
+         "generic.armor": 7,
+         "generic.durability": 1920
+      },
+      "magistuarmory:diamond_kiteshield": {
+         "generic.armor": 7,
+         "generic.durability": 1920,
+         "generic.knockback_resistance": 0.30
+      },
+      "magistuarmory:diamond_pavese": {
+         "generic.armor": 7,
+         "generic.durability": 1920
+      },
+      "magistuarmory:diamond_rondache": {
+         "generic.armor": 7,
+         "generic.durability": 1920
+      },
+      "magistuarmory:diamond_roundshield": {
+         "generic.armor": 7,
+         "generic.durability": 1920
+      },
+      "magistuarmory:diamond_target": {
+         "generic.armor": 7,
+         "generic.durability": 1920
+      },
+      "magistuarmory:diamond_tartsche": {
+         "generic.armor": 7,
+         "generic.durability": 1920,
+         "generic.knockback_resistance": 0.30
+      },
+      "magistuarmory:gold_buckler": {
+         "generic.armor": 6,
+         "generic.durability": 720
+      },
+      "magistuarmory:gold_ellipticalshield": {
+         "generic.armor": 6,
+         "generic.durability": 720,
+         "generic.knockback_resistance": 0.25
+      },
+      "magistuarmory:gold_heatershield": {
+         "generic.armor": 6,
+         "generic.durability": 720
+      },
+      "magistuarmory:gold_kiteshield": {
+         "generic.armor": 6,
+         "generic.durability": 720,
+         "generic.knockback_resistance": 0.25
+      },
+      "magistuarmory:gold_pavese": {
+         "generic.armor": 6,
+         "generic.durability": 720
+      },
+      "magistuarmory:gold_rondache": {
+         "generic.armor": 6,
+         "generic.durability": 720
+      },
+      "magistuarmory:gold_roundshield": {
+         "generic.armor": 6,
+         "generic.durability": 720
+      },
+      "magistuarmory:gold_target": {
+         "generic.armor": 6,
+         "generic.durability": 720
+      },
+      "magistuarmory:gold_tartsche": {
+         "generic.armor": 6,
+         "generic.durability": 720,
+         "generic.knockback_resistance": 0.25
+      },
+      "magistuarmory:iron_buckler": {
+         "generic.armor": 5,
+         "generic.durability": 480
+      },
+      "magistuarmory:iron_ellipticalshield": {
+         "generic.armor": 5,
+         "generic.durability": 480,
+         "generic.knockback_resistance": 0.2
+      },
+      "magistuarmory:iron_heatershield": {
+         "generic.armor": 5,
+         "generic.durability": 480
+      },
+      "magistuarmory:iron_kiteshield": {
+         "generic.armor": 5,
+         "generic.durability": 480,
+         "generic.knockback_resistance": 0.2
+      },
+      "magistuarmory:iron_pavese": {
+         "generic.armor": 5,
+         "generic.durability": 480
+      },
+      "magistuarmory:iron_rondache": {
+         "generic.armor": 5,
+         "generic.durability": 480
+      },
+      "magistuarmory:iron_roundshield": {
+         "generic.armor": 5,
+         "generic.durability": 480
+      },
+      "magistuarmory:iron_target": {
+         "generic.armor": 5,
+         "generic.durability": 480
+      },
+      "magistuarmory:iron_tartsche": {
+         "generic.armor": 5,
+         "generic.durability": 480,
+         "generic.knockback_resistance": 0.2
+      },
+      "magistuarmory:netherite_buckler": {
+         "generic.armor": 8,
+         "generic.durability": 3840
+      },
+      "magistuarmory:netherite_ellipticalshield": {
+         "generic.armor": 8,
+         "generic.durability": 3840,
+         "generic.knockback_resistance": 0.35
+      },
+      "magistuarmory:netherite_heatershield": {
+         "generic.armor": 8,
+         "generic.durability": 3840
+      },
+      "magistuarmory:netherite_kiteshield": {
+         "generic.armor": 8,
+         "generic.durability": 3840,
+         "generic.knockback_resistance": 0.35
+      },
+      "magistuarmory:netherite_pavese": {
+         "generic.armor": 8,
+         "generic.durability": 3840
+      },
+      "magistuarmory:netherite_rondache": {
+         "generic.armor": 8,
+         "generic.durability": 3840
+      },
+      "magistuarmory:netherite_roundshield": {
+         "generic.armor": 8,
+         "generic.durability": 3840
+      },
+      "magistuarmory:netherite_target": {
+         "generic.armor": 8,
+         "generic.durability": 3840
+      },
+      "magistuarmory:netherite_tartsche": {
+         "generic.armor": 8,
+         "generic.durability": 3840,
+         "generic.knockback_resistance": 0.35
+      },
+      "magistuarmory:silver_buckler": {
+         "generic.armor": 7,
+         "generic.durability": 1080
+      },
+      "magistuarmory:silver_ellipticalshield": {
+         "generic.armor": 7,
+         "generic.durability": 1080
+      },
+      "magistuarmory:silver_heatershield": {
+         "generic.armor": 7,
+         "generic.durability": 1080
+      },
+      "magistuarmory:silver_kiteshield": {
+         "generic.armor": 7,
+         "generic.durability": 1080
+      },
+      "magistuarmory:silver_pavese": {
+         "generic.armor": 7,
+         "generic.durability": 1080
+      },
+      "magistuarmory:silver_rondache": {
+         "generic.armor": 7,
+         "generic.durability": 1080
+      },
+      "magistuarmory:silver_roundshield": {
+         "generic.armor": 7,
+         "generic.durability": 1080
+      },
+      "magistuarmory:silver_target": {
+         "generic.armor": 7,
+         "generic.durability": 1080
+      },
+      "magistuarmory:silver_tartsche": {
+         "generic.armor": 7,
+         "generic.durability": 1080
+      },
+      "magistuarmory:steel_buckler": {
+         "generic.armor": 6,
+         "generic.durability": 960
+      },
+      "magistuarmory:steel_ellipticalshield": {
+         "generic.armor": 6,
+         "generic.durability": 960
+      },
+      "magistuarmory:steel_heatershield": {
+         "generic.armor": 6,
+         "generic.durability": 960
+      },
+      "magistuarmory:steel_kiteshield": {
+         "generic.armor": 6,
+         "generic.durability": 960
+      },
+      "magistuarmory:steel_pavese": {
+         "generic.armor": 6,
+         "generic.durability": 960
+      },
+      "magistuarmory:steel_rondache": {
+         "generic.armor": 6,
+         "generic.durability": 960
+      },
+      "magistuarmory:steel_roundshield": {
+         "generic.armor": 6,
+         "generic.durability": 960
+      },
+      "magistuarmory:steel_target": {
+         "generic.armor": 6,
+         "generic.durability": 960
+      },
+      "magistuarmory:steel_tartsche": {
+         "generic.armor": 6,
+         "generic.durability": 960
+      },
+      "magistuarmory:tin_buckler": {
+         "generic.armor": 3,
+         "generic.durability": 120
+      },
+      "magistuarmory:tin_ellipticalshield": {
+         "generic.armor": 3,
+         "generic.durability": 120,
+         "generic.knockback_resistance": 0.1
+      },
+      "magistuarmory:tin_heatershield": {
+         "generic.armor": 3,
+         "generic.durability": 120
+      },
+      "magistuarmory:tin_kiteshield": {
+         "generic.armor": 3,
+         "generic.durability": 120,
+         "generic.knockback_resistance": 0.1
+      },
+      "magistuarmory:tin_pavese": {
+         "generic.armor": 3,
+         "generic.durability": 120
+      },
+      "magistuarmory:tin_rondache": {
+         "generic.armor": 3,
+         "generic.durability": 120
+      },
+      "magistuarmory:tin_roundshield": {
+         "generic.armor": 3,
+         "generic.durability": 120
+      },
+      "magistuarmory:tin_target": {
+         "generic.armor": 3,
+         "generic.durability": 120
+      },
+      "magistuarmory:tin_tartsche": {
+         "generic.armor": 3,
+         "generic.durability": 120,
+         "generic.knockback_resistance": 0.1
+      },
+      "magistuarmory:wood_buckler": {
+         "generic.armor": 2,
+         "generic.durability": 60
+      },
+      "magistuarmory:wood_ellipticalshield": {
+         "generic.armor": 2,
+         "generic.durability": 60,
+         "generic.knockback_resistance": 0.1
+      },
+      "magistuarmory:wood_heatershield": {
+         "generic.armor": 2,
+         "generic.durability": 60
+      },
+      "magistuarmory:wood_kiteshield": {
+         "generic.armor": 2,
+         "generic.durability": 60,
+         "generic.knockback_resistance": 0.1
+      },
+      "magistuarmory:wood_pavese": {
+         "generic.armor": 2,
+         "generic.durability": 60
+      },
+      "magistuarmory:wood_rondache": {
+         "generic.armor": 2,
+         "generic.durability": 60
+      },
+      "magistuarmory:wood_roundshield": {
+         "generic.armor": 2,
+         "generic.durability": 60
+      },
+      "magistuarmory:wood_target": {
+         "generic.armor": 2,
+         "generic.durability": 60
+      },
+      "magistuarmory:wood_tartsche": {
+         "generic.armor": 2,
+         "generic.durability": 60,
+         "generic.knockback_resistance": 0.1
+      }
+   }
+}

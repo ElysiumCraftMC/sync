@@ -1,0 +1,6 @@
+//Adds the custom ElysiumLore to the given items,
+//disabling this won't change the already-existing items with a lore
+{
+  "enable": true,
+  "items": {}
+}

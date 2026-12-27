@@ -1,0 +1,8 @@
+{
+  "disableVanillaXP": true,
+  "disablePlayerList": true,
+  "disableJoinLeaveMessage": true,
+  "forceDisableMobSpawning": true,
+  "reloadOriginOnDatapackReload": true,
+  "afkPlayer": 1800
+}

@@ -1,0 +1,1254 @@
+//OPERATION  0 -> Addition, 1 -> Multiply base, 2 -> Multiply total
+{
+   "enable": true,
+   "armors": {
+      "candlelight:cooking_hat": {
+         "generic.armor": 0,
+         "generic.durability": 120
+      },
+      "elysium:alchemist_helmet": {
+         "generic.armor": 0,
+         "generic.durability": 120
+      },
+      "elysium:bandana": {
+         "generic.armor": 0,
+         "generic.durability": 60
+      },
+      "elysium:cappello": {
+         "generic.armor": 0,
+         "generic.durability": 60
+      },
+      "elysium:maglia_acqua_corta": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_acqua_corta_alt": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_acqua_lunga": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_acqua_lunga_alt": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_blu_corta": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_blu_corta_alt": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_blu_lunga": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_blu_lunga_alt": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_corta": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_lunga": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_marrone_corta": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_marrone_corta_alt": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_marrone_lunga": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_marrone_lunga_alt": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_rossa_corta": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_rossa_corta_alt": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_rossa_lunga": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_rossa_lunga_alt": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_verde_corta": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_verde_corta_alt": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_verde_lunga": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_verde_lunga_alt": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_viola_corta": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_viola_corta_alt": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_viola_lunga": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:maglia_viola_lunga_alt": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:miner_helmet": {
+         "generic.armor": 0,
+         "generic.durability": 120
+      },
+      "elysium:pantalone": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:pantalone_acqua": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:pantalone_blu": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:pantalone_marrone": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:pantalone_rosso": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:pantalone_verde": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:pantalone_viola": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:stivali": {
+         "generic.armor": 0,
+         "generic.durability": 60
+      },
+      "elysium:stracci": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "elysium:t0_hood": {
+         "generic.armor": 1,
+         "generic.durability": 120
+      },
+      "elysium:t1_hood": {
+         "generic.armor": 2,
+         "generic.durability": 240
+      },
+      "elysium:t2_arcane_hood": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "elysium:t2_fire_hood": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "elysium:t2_frost_hood": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "elysium:t2_prior_hood": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "elysium:t3_arcane_hood": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_arcane_robe_chest": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_arcane_robe_feet": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_arcane_robe_head": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_arcane_robe_legs": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_fire_hood": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_fire_robe_chest": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_fire_robe_feet": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_fire_robe_head": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_fire_robe_legs": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_frost_hood": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_frost_robe_chest": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_frost_robe_feet": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_frost_robe_head": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_frost_robe_legs": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_prior_hood": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_prior_robe_chest": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_prior_robe_feet": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_prior_robe_head": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t3_prior_robe_legs": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "elysium:t4_arcane_hood": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_arcane_robe_chest": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_arcane_robe_feet": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_arcane_robe_head": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_arcane_robe_legs": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_fire_hood": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_fire_robe_chest": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_fire_robe_feet": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_fire_robe_head": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_fire_robe_legs": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_frost_hood": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_frost_robe_chest": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_frost_robe_feet": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_frost_robe_head": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_frost_robe_legs": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_prior_hood": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_prior_robe_chest": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_prior_robe_feet": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_prior_robe_head": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t4_prior_robe_legs": {
+         "generic.armor": 3,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "elysium:t5_arcane_hood": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_arcane_robe_chest": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_arcane_robe_feet": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_arcane_robe_head": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_arcane_robe_legs": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_fire_hood": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_fire_robe_chest": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_fire_robe_feet": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_fire_robe_head": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_fire_robe_legs": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_frost_hood": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_frost_robe_chest": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_frost_robe_feet": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_frost_robe_head": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_frost_robe_legs": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_prior_hood": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_prior_robe_chest": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_prior_robe_feet": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_prior_robe_head": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "elysium:t5_prior_robe_legs": {
+         "generic.armor": 4,
+         "generic.armor_toughness": 3,
+         "generic.durability": 3840
+      },
+      "endermanoverhaul:badlands_hood": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "endermanoverhaul:savanna_hood": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "endermanoverhaul:snowy_hood": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "immersive_armors:robe_boots": {
+         "generic.armor": 1,
+         "generic.durability": 240
+      },
+      "immersive_armors:robe_chestplate": {
+         "generic.armor": 2,
+         "generic.durability": 240
+      },
+      "immersive_armors:robe_helmet": {
+         "generic.armor": 1,
+         "generic.durability": 240
+      },
+      "immersive_armors:robe_leggings": {
+         "generic.armor": 2,
+         "generic.durability": 240
+      },
+      "immersive_armors:steampunk_helmet": {
+         "generic.armor": 0,
+         "generic.durability": 120
+      },
+      "immersive_armors:wooden_boots": {
+         "generic.armor": 2,
+         "generic.durability": 240
+      },
+      "immersive_armors:wooden_chestplate": {
+         "generic.armor": 3,
+         "generic.durability": 240
+      },
+      "immersive_armors:wooden_helmet": {
+         "generic.armor": 2,
+         "generic.durability": 240
+      },
+      "immersive_armors:wooden_leggings": {
+         "generic.armor": 3,
+         "generic.durability": 240
+      },
+      "magistuarmory:brigandine_chestplate": {
+         "generic.armor": 3,
+         "generic.durability": 240
+      },
+      "magistuarmory:chainmail_boots": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "magistuarmory:chainmail_chestplate": {
+         "generic.armor": 4,
+         "generic.durability": 480
+      },
+      "magistuarmory:chainmail_helmet": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "magistuarmory:chainmail_leggings": {
+         "generic.armor": 4,
+         "generic.durability": 480
+      },
+      "magistuarmory:coif": {
+         "generic.armor": 1,
+         "generic.durability": 120
+      },
+      "magistuarmory:crown_decoration": {
+         "generic.armor": 0
+      },
+      "magistuarmory:cuirassier_boots": {
+         "elysium:armor_unbreaking": 0.1,
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 480
+      },
+      "magistuarmory:cuirassier_chestplate": {
+         "elysium:armor_unbreaking": 0.1,
+         "generic.armor": 4,
+         "generic.armor_toughness": 1,
+         "generic.durability": 480
+      },
+      "magistuarmory:cuirassier_helmet": {
+         "elysium:armor_unbreaking": 0.1,
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 480
+      },
+      "magistuarmory:cuirassier_leggings": {
+         "elysium:armor_unbreaking": 0.1,
+         "generic.armor": 4,
+         "generic.armor_toughness": 1,
+         "generic.durability": 480
+      },
+      "magistuarmory:gambeson_boots": {
+         "generic.armor": 1,
+         "generic.durability": 120
+      },
+      "magistuarmory:gambeson_chestplate": {
+         "generic.armor": 2,
+         "generic.durability": 120
+      },
+      "magistuarmory:jousting_boots": {
+         "elysium:armor_unbreaking": 0.14,
+         "generic.armor": 4,
+         "generic.armor_toughness": 2,
+         "generic.durability": 960
+      },
+      "magistuarmory:jousting_chestplate": {
+         "elysium:armor_unbreaking": 0.14,
+         "generic.armor": 4,
+         "generic.armor_toughness": 2,
+         "generic.durability": 960
+      },
+      "magistuarmory:jousting_leggings": {
+         "elysium:armor_unbreaking": 0.14,
+         "generic.armor": 4,
+         "generic.armor_toughness": 2,
+         "generic.durability": 960
+      },
+      "magistuarmory:kettlehat": {
+         "elysium:armor_unbreaking": 0.04,
+         "generic.armor": 4,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "magistuarmory:knight_boots": {
+         "elysium:armor_unbreaking": 0.14,
+         "generic.armor": 4,
+         "generic.armor_toughness": 2,
+         "generic.durability": 960
+      },
+      "magistuarmory:knight_chestplate": {
+         "elysium:armor_unbreaking": 0.14,
+         "generic.armor": 4,
+         "generic.armor_toughness": 2,
+         "generic.durability": 960
+      },
+      "magistuarmory:knight_leggings": {
+         "elysium:armor_unbreaking": 0.14,
+         "generic.armor": 4,
+         "generic.armor_toughness": 2,
+         "generic.durability": 960
+      },
+      "magistuarmory:lamellar_chestplate": {
+         "generic.armor": 4,
+         "generic.durability": 480
+      },
+      "magistuarmory:maximilian_boots": {
+         "elysium:armor_unbreaking": 0.14,
+         "generic.armor": 4,
+         "generic.armor_toughness": 2,
+         "generic.durability": 960
+      },
+      "magistuarmory:maximilian_chestplate": {
+         "elysium:armor_unbreaking": 0.14,
+         "generic.armor": 4,
+         "generic.armor_toughness": 2,
+         "generic.durability": 960
+      },
+      "magistuarmory:maximilian_helmet": {
+         "elysium:armor_unbreaking": 0.14,
+         "generic.armor": 4,
+         "generic.armor_toughness": 2,
+         "generic.durability": 960
+      },
+      "magistuarmory:maximilian_leggings": {
+         "elysium:armor_unbreaking": 0.14,
+         "generic.armor": 4,
+         "generic.armor_toughness": 2,
+         "generic.durability": 960
+      },
+      "magistuarmory:minicrown_decoration": {
+         "generic.armor": 0
+      },
+      "magistuarmory:norman_helmet": {
+         "elysium:armor_unbreaking": 0.04,
+         "generic.armor": 4,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "magistuarmory:pantyhose": {
+         "generic.armor": 2,
+         "generic.durability": 120
+      },
+      "magistuarmory:platemail_boots": {
+         "elysium:armor_unbreaking": 0.04,
+         "generic.armor": 4,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "magistuarmory:platemail_chestplate": {
+         "elysium:armor_unbreaking": 0.04,
+         "generic.armor": 4,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "magistuarmory:platemail_leggings": {
+         "elysium:armor_unbreaking": 0.04,
+         "generic.armor": 4,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "magistuarmory:rustedbarbute": {
+         "generic.armor": 0,
+         "generic.durability": 480
+      },
+      "magistuarmory:rustedchainmail_boots": {
+         "generic.armor": 0,
+         "generic.durability": 480
+      },
+      "magistuarmory:rustedchainmail_chestplate": {
+         "generic.armor": 0,
+         "generic.durability": 480
+      },
+      "magistuarmory:rustedchainmail_helmet": {
+         "generic.armor": 0,
+         "generic.durability": 480
+      },
+      "magistuarmory:rustedchainmail_leggings": {
+         "generic.armor": 0,
+         "generic.durability": 480
+      },
+      "magistuarmory:rustedcrusader_boots": {
+         "generic.armor": 0,
+         "generic.durability": 480
+      },
+      "magistuarmory:rustedcrusader_chestplate": {
+         "generic.armor": 0,
+         "generic.durability": 480
+      },
+      "magistuarmory:rustedgreathelm": {
+         "generic.armor": 0,
+         "generic.durability": 480
+      },
+      "magistuarmory:rustedhalfarmor_chestplate": {
+         "generic.armor": 0,
+         "generic.durability": 480
+      },
+      "magistuarmory:rustedkettlehat": {
+         "generic.armor": 0,
+         "generic.durability": 480
+      },
+      "magistuarmory:rustednorman_helmet": {
+         "generic.armor": 0,
+         "generic.durability": 480
+      },
+      "magistuarmory:sallet": {
+         "elysium:armor_unbreaking": 0.14,
+         "generic.armor": 4,
+         "generic.armor_toughness": 2,
+         "generic.durability": 960
+      },
+      "magistuarmory:stechhelm": {
+         "elysium:armor_unbreaking": 0.14,
+         "generic.armor": 4,
+         "generic.armor_toughness": 2,
+         "generic.durability": 960
+      },
+      "magistuarmory:xivcenturyknight_boots": {
+         "elysium:armor_unbreaking": 0.04,
+         "generic.armor": 4,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "magistuarmory:xivcenturyknight_chestplate": {
+         "elysium:armor_unbreaking": 0.04,
+         "generic.armor": 4,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "magistuarmory:xivcenturyknight_leggings": {
+         "elysium:armor_unbreaking": 0.04,
+         "generic.armor": 4,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "magistuarmoryaddon:chained_gambeson": {
+         "generic.armor": 3,
+         "generic.durability": 240
+      },
+      "magistuarmoryaddon:chained_gambeson_boots": {
+         "generic.armor": 2,
+         "generic.durability": 240
+      },
+      "magistuarmoryaddon:chapel": {
+         "generic.armor": 2,
+         "generic.durability": 240
+      },
+      "magistuarmoryaddon:coat_of_plates_boots": {
+         "generic.armor": 2,
+         "generic.durability": 240
+      },
+      "magistuarmoryaddon:coat_of_plates_chestplate": {
+         "generic.armor": 3,
+         "generic.durability": 240
+      },
+      "magistuarmoryaddon:dark_gilded_greenwich_chestplate": {
+         "elysium:armor_unbreaking": 1,
+         "generic.armor": 80,
+         "generic.armor_toughness": 2,
+         "generic.durability": 3000
+      },
+      "magistuarmoryaddon:dark_jousting_boots": {
+         "elysium:armor_unbreaking": 0.22,
+         "generic.armor": 6,
+         "generic.armor_toughness": 4,
+         "generic.durability": 3840
+      },
+      "magistuarmoryaddon:dark_jousting_chestplate": {
+         "elysium:armor_unbreaking": 0.22,
+         "generic.armor": 6,
+         "generic.armor_toughness": 4,
+         "generic.durability": 3840
+      },
+      "magistuarmoryaddon:dark_jousting_helmet": {
+         "elysium:armor_unbreaking": 0.22,
+         "generic.armor": 6,
+         "generic.armor_toughness": 4,
+         "generic.durability": 3840
+      },
+      "magistuarmoryaddon:dark_jousting_leggings": {
+         "elysium:armor_unbreaking": 0.22,
+         "generic.armor": 6,
+         "generic.armor_toughness": 4,
+         "generic.durability": 3840
+      },
+      "magistuarmoryaddon:dark_knight_boots": {
+         "elysium:armor_unbreaking": 0.22,
+         "generic.armor": 6,
+         "generic.armor_toughness": 4,
+         "generic.durability": 3840
+      },
+      "magistuarmoryaddon:dark_knight_chestplate": {
+         "elysium:armor_unbreaking": 0.22,
+         "generic.armor": 6,
+         "generic.armor_toughness": 4,
+         "generic.durability": 3840
+      },
+      "magistuarmoryaddon:dark_knight_helmet": {
+         "elysium:armor_unbreaking": 0.22,
+         "generic.armor": 6,
+         "generic.armor_toughness": 4,
+         "generic.durability": 3840
+      },
+      "magistuarmoryaddon:dark_knight_leggings": {
+         "elysium:armor_unbreaking": 0.22,
+         "generic.armor": 6,
+         "generic.armor_toughness": 4,
+         "generic.durability": 3840
+      },
+      "magistuarmoryaddon:dark_maximilian_boots": {
+         "elysium:armor_unbreaking": 0.22,
+         "generic.armor": 6,
+         "generic.armor_toughness": 4,
+         "generic.durability": 3840
+      },
+      "magistuarmoryaddon:dark_maximilian_chestplate": {
+         "elysium:armor_unbreaking": 0.22,
+         "generic.armor": 6,
+         "generic.armor_toughness": 4,
+         "generic.durability": 3840
+      },
+      "magistuarmoryaddon:dark_maximilian_helmet": {
+         "elysium:armor_unbreaking": 0.22,
+         "generic.armor": 6,
+         "generic.armor_toughness": 4,
+         "generic.durability": 3840
+      },
+      "magistuarmoryaddon:dark_maximilian_leggings": {
+         "elysium:armor_unbreaking": 0.22,
+         "generic.armor": 6,
+         "generic.armor_toughness": 4,
+         "generic.durability": 3840
+      },
+      "magistuarmoryaddon:darkblued_gothic_boots": {
+         "elysium:armor_unbreaking": 0.18,
+         "generic.armor": 5,
+         "generic.armor_toughness": 3,
+         "generic.durability": 1920
+      },
+      "magistuarmoryaddon:darkblued_gothic_chestplate": {
+         "elysium:armor_unbreaking": 0.18,
+         "generic.armor": 5,
+         "generic.armor_toughness": 3,
+         "generic.durability": 1920
+      },
+      "magistuarmoryaddon:darkblued_gothic_leggings": {
+         "elysium:armor_unbreaking": 0.18,
+         "generic.armor": 5,
+         "generic.armor_toughness": 3,
+         "generic.durability": 1920
+      },
+      "magistuarmoryaddon:darkblued_greenwich_armet": {
+         "elysium:armor_unbreaking": 0.18,
+         "generic.armor": 5,
+         "generic.armor_toughness": 3,
+         "generic.durability": 1920
+      },
+      "magistuarmoryaddon:darkblued_knight_boots": {
+         "elysium:armor_unbreaking": 0.18,
+         "generic.armor": 5,
+         "generic.armor_toughness": 3,
+         "generic.durability": 1920
+      },
+      "magistuarmoryaddon:darkblued_knight_chestplate": {
+         "elysium:armor_unbreaking": 0.18,
+         "generic.armor": 5,
+         "generic.armor_toughness": 3,
+         "generic.durability": 1920
+      },
+      "magistuarmoryaddon:darkblued_knight_leggings": {
+         "elysium:armor_unbreaking": 0.18,
+         "generic.armor": 5,
+         "generic.armor_toughness": 3,
+         "generic.durability": 1920
+      },
+      "magistuarmoryaddon:darkblued_maximilian_boots": {
+         "elysium:armor_unbreaking": 0.18,
+         "generic.armor": 5,
+         "generic.armor_toughness": 3,
+         "generic.durability": 1920
+      },
+      "magistuarmoryaddon:darkblued_maximilian_chestplate": {
+         "elysium:armor_unbreaking": 0.18,
+         "generic.armor": 5,
+         "generic.armor_toughness": 3,
+         "generic.durability": 1920
+      },
+      "magistuarmoryaddon:darkblued_maximilian_helmet": {
+         "elysium:armor_unbreaking": 0.18,
+         "generic.armor": 5,
+         "generic.armor_toughness": 3,
+         "generic.durability": 1920
+      },
+      "magistuarmoryaddon:darkblued_maximilian_leggings": {
+         "elysium:armor_unbreaking": 0.18,
+         "generic.armor": 5,
+         "generic.armor_toughness": 3,
+         "generic.durability": 1920
+      },
+      "magistuarmoryaddon:darkblued_sallet": {
+         "elysium:armor_unbreaking": 0.18,
+         "generic.armor": 5,
+         "generic.armor_toughness": 3,
+         "generic.durability": 1920
+      },
+      "magistuarmoryaddon:gallowglass_leggings": {
+         "generic.armor": 3,
+         "generic.durability": 240
+      },
+      "magistuarmoryaddon:heavy_brigandine_chestplate": {
+         "generic.armor": 3,
+         "generic.durability": 240
+      },
+      "magistuarmoryaddon:heavy_brigandine_leggings": {
+         "generic.armor": 3,
+         "generic.durability": 240
+      },
+      "magistuarmoryaddon:landsknecht_black_hat_decoration": {
+         "generic.armor": 0
+      },
+      "magistuarmoryaddon:landsknecht_blue_hat_decoration": {
+         "generic.armor": 0
+      },
+      "magistuarmoryaddon:landsknecht_brown_hat_decoration": {
+         "generic.armor": 0
+      },
+      "magistuarmoryaddon:landsknecht_cyan_hat_decoration": {
+         "generic.armor": 0
+      },
+      "magistuarmoryaddon:landsknecht_gray_hat_decoration": {
+         "generic.armor": 0
+      },
+      "magistuarmoryaddon:landsknecht_green_hat_decoration": {
+         "generic.armor": 0
+      },
+      "magistuarmoryaddon:landsknecht_light_blue_hat_decoration": {
+         "generic.armor": 0
+      },
+      "magistuarmoryaddon:landsknecht_light_gray_hat_decoration": {
+         "generic.armor": 0
+      },
+      "magistuarmoryaddon:landsknecht_lime_hat_decoration": {
+         "generic.armor": 0
+      },
+      "magistuarmoryaddon:landsknecht_magenta_hat_decoration": {
+         "generic.armor": 0
+      },
+      "magistuarmoryaddon:landsknecht_orange_hat_decoration": {
+         "generic.armor": 0
+      },
+      "magistuarmoryaddon:landsknecht_purple_hat_decoration": {
+         "generic.armor": 0
+      },
+      "magistuarmoryaddon:landsknecht_red_hat_decoration": {
+         "generic.armor": 0
+      },
+      "magistuarmoryaddon:landsknecht_white_hat_decoration": {
+         "generic.armor": 0
+      },
+      "magistuarmoryaddon:landsknecht_yellow_hat_decoration": {
+         "generic.armor": 0
+      },
+      "magistuarmoryaddon:linen_coif": {
+         "generic.armor": 2,
+         "generic.durability": 240
+      },
+      "magistuarmoryaddon:scale_helmet": {
+         "elysium:armor_unbreaking": 0.04,
+         "generic.armor": 4,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "magistuarmoryaddon:tunic": {
+         "generic.armor": 1,
+         "generic.durability": 60
+      },
+      "magistuarmoryaddon:tunic_boots": {
+         "generic.armor": 0,
+         "generic.durability": 60
+      },
+      "magistuarmoryaddon:xiii_century_knight_boots": {
+         "elysium:armor_unbreaking": 0.04,
+         "generic.armor": 4,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "magistuarmoryaddon:xiii_century_knight_chestplate": {
+         "elysium:armor_unbreaking": 0.04,
+         "generic.armor": 4,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "magistuarmoryaddon:xiii_century_knight_leggings": {
+         "elysium:armor_unbreaking": 0.04,
+         "generic.armor": 4,
+         "generic.armor_toughness": 1,
+         "generic.durability": 960
+      },
+      "minecraft:chainmail_boots": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "minecraft:chainmail_chestplate": {
+         "generic.armor": 4,
+         "generic.durability": 480
+      },
+      "minecraft:chainmail_helmet": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "minecraft:chainmail_leggings": {
+         "generic.armor": 4,
+         "generic.durability": 480
+      },
+      "minecraft:diamond_boots": {
+         "elysium:armor_unbreaking": 0.06,
+         "generic.armor": 4,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "minecraft:diamond_chestplate": {
+         "elysium:armor_unbreaking": 0.06,
+         "generic.armor": 5,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "minecraft:diamond_helmet": {
+         "elysium:armor_unbreaking": 0.06,
+         "generic.armor": 4,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "minecraft:diamond_leggings": {
+         "elysium:armor_unbreaking": 0.06,
+         "generic.armor": 5,
+         "generic.armor_toughness": 2,
+         "generic.durability": 1920
+      },
+      "minecraft:iron_boots": {
+         "elysium:armor_unbreaking": 0.1,
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 480
+      },
+      "minecraft:iron_chestplate": {
+         "elysium:armor_unbreaking": 0.1,
+         "generic.armor": 4,
+         "generic.armor_toughness": 1,
+         "generic.durability": 480
+      },
+      "minecraft:iron_helmet": {
+         "elysium:armor_unbreaking": 0.1,
+         "generic.armor": 3,
+         "generic.armor_toughness": 1,
+         "generic.durability": 480
+      },
+      "minecraft:iron_leggings": {
+         "elysium:armor_unbreaking": 0.1,
+         "generic.armor": 4,
+         "generic.armor_toughness": 1,
+         "generic.durability": 480
+      },
+      "minecraft:leather_boots": {
+         "generic.armor": 1,
+         "generic.durability": 240
+      },
+      "minecraft:leather_chestplate": {
+         "generic.armor": 2,
+         "generic.durability": 240
+      },
+      "minecraft:leather_helmet": {
+         "generic.armor": 1,
+         "generic.durability": 240
+      },
+      "minecraft:leather_leggings": {
+         "generic.armor": 2,
+         "generic.durability": 240
+      },
+      "minecraft:netherite_boots": {
+         "elysium:armor_unbreaking": 0.08,
+         "generic.armor": 5,
+         "generic.armor_toughness": 2,
+         "generic.durability": 3840
+      },
+      "minecraft:netherite_chestplate": {
+         "elysium:armor_unbreaking": 0.08,
+         "generic.armor": 6,
+         "generic.armor_toughness": 2,
+         "generic.durability": 3840
+      },
+      "minecraft:netherite_helmet": {
+         "elysium:armor_unbreaking": 0.08,
+         "generic.armor": 5,
+         "generic.armor_toughness": 2,
+         "generic.durability": 3840
+      },
+      "minecraft:netherite_leggings": {
+         "elysium:armor_unbreaking": 0.08,
+         "generic.armor": 6,
+         "generic.armor_toughness": 2,
+         "generic.durability": 3840
+      },
+      "miskatonicmysteries:dark_hood": {
+         "generic.armor": 0,
+         "generic.durability": 120
+      },
+      "miskatonicmysteries:dark_robe": {
+         "generic.armor": 0,
+         "generic.durability": 120
+      },
+      "miskatonicmysteries:dark_skirt": {
+         "generic.armor": 0,
+         "generic.durability": 120
+      },
+      "modifiers": {
+         "generic.armor": 0
+      },
+      "paladins:priest_robe_chest": {
+         "generic.armor": 1,
+         "generic.durability": 120
+      },
+      "paladins:priest_robe_feet": {
+         "generic.armor": 1,
+         "generic.durability": 120
+      },
+      "paladins:priest_robe_head": {
+         "generic.armor": 1,
+         "generic.durability": 120
+      },
+      "paladins:priest_robe_legs": {
+         "generic.armor": 1,
+         "generic.durability": 120
+      },
+      "paladins:prior_robe_chest": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "paladins:prior_robe_feet": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "paladins:prior_robe_head": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "paladins:prior_robe_legs": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "vinery:straw_hat": {
+         "generic.armor": 0,
+         "generic.durability": 120
+      },
+      "wizards:arcane_robe_chest": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "wizards:arcane_robe_feet": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "wizards:arcane_robe_head": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "wizards:arcane_robe_legs": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "wizards:fire_robe_chest": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "wizards:fire_robe_feet": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "wizards:fire_robe_head": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "wizards:fire_robe_legs": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "wizards:frost_robe_chest": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "wizards:frost_robe_feet": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "wizards:frost_robe_head": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "wizards:frost_robe_legs": {
+         "generic.armor": 3,
+         "generic.durability": 480
+      },
+      "wizards:wizard_robe_chest": {
+         "generic.armor": 2,
+         "generic.durability": 240
+      },
+      "wizards:wizard_robe_feet": {
+         "generic.armor": 2,
+         "generic.durability": 240
+      },
+      "wizards:wizard_robe_head": {
+         "generic.armor": 2,
+         "generic.durability": 240
+      },
+      "wizards:wizard_robe_legs": {
+         "generic.armor": 2,
+         "generic.durability": 240
+      }
+   }
+}
