@@ -1,7 +1,0 @@
-{
-	enable: true,
-	// Specify as "modid:id_item":"name" TEST
-	items: {
-		
-	},
-}
